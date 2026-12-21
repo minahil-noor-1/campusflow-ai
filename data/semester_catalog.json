@@ -1,0 +1,3419 @@
+{
+  "programs": [
+    "BSCS",
+    "BSAI",
+    "BSSE",
+    "BSDS"
+  ],
+  "semesters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "max_credits": 18,
+  "courses": [
+    {
+      "code": "CS101",
+      "name": "Programming Fundamentals",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        1,
+        3
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        }
+      ]
+    },
+    {
+      "code": "CS102",
+      "name": "Introduction to Computing",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        1,
+        3
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 540,
+          "end": 630
+        }
+      ]
+    },
+    {
+      "code": "MT101",
+      "name": "Discrete Mathematics",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        1,
+        3
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 540,
+          "end": 630
+        }
+      ]
+    },
+    {
+      "code": "EN101",
+      "name": "Academic Writing",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        1,
+        3
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 540,
+          "end": 630
+        }
+      ]
+    },
+    {
+      "code": "CS111",
+      "name": "Object-Oriented Programming",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        2,
+        4
+      ],
+      "prerequisites": [
+        "CS101"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 540,
+          "end": 630
+        }
+      ]
+    },
+    {
+      "code": "MT111",
+      "name": "Linear Algebra",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI"
+      ],
+      "semesters": [
+        2,
+        4
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 540,
+          "end": 630
+        }
+      ]
+    },
+    {
+      "code": "CS112",
+      "name": "Digital Logic",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        2,
+        4
+      ],
+      "prerequisites": [
+        "CS102"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 660,
+          "end": 750
+        }
+      ]
+    },
+    {
+      "code": "ST101",
+      "name": "Probability and Statistics",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI"
+      ],
+      "semesters": [
+        2,
+        4
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 660,
+          "end": 750
+        }
+      ]
+    },
+    {
+      "code": "CS201",
+      "name": "Data Structures",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        3
+      ],
+      "prerequisites": [
+        "CS111"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 540,
+          "end": 630
+        }
+      ]
+    },
+    {
+      "code": "CS202",
+      "name": "Database Systems",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        3
+      ],
+      "prerequisites": [
+        "CS101"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 600,
+          "end": 690
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 660,
+          "end": 750
+        }
+      ]
+    },
+    {
+      "code": "CS203",
+      "name": "Computer Organization",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        3
+      ],
+      "prerequisites": [
+        "CS112"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 660,
+          "end": 750
+        }
+      ]
+    },
+    {
+      "code": "AI201",
+      "name": "Introduction to AI",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        3
+      ],
+      "prerequisites": [
+        "CS111",
+        "MT101"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 660,
+          "end": 750
+        }
+      ]
+    },
+    {
+      "code": "CS211",
+      "name": "Operating Systems",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "CS201"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 660,
+          "end": 750
+        }
+      ]
+    },
+    {
+      "code": "CS212",
+      "name": "Software Engineering",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "CS111"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        }
+      ]
+    },
+    {
+      "code": "AI211",
+      "name": "Machine Learning",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "AI201",
+        "MT111",
+        "ST101"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        }
+      ]
+    },
+    {
+      "code": "CS213",
+      "name": "Computer Networks",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "CS112"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 540,
+          "end": 630
+        }
+      ]
+    },
+    {
+      "code": "MT102",
+      "name": "Calculus I",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        1
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "EN102",
+      "name": "Communication Skills",
+      "credits": 2,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        1
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "HU101",
+      "name": "Ethics and Society",
+      "credits": 2,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        1
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "MT112",
+      "name": "Linear Algebra",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        2
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS114",
+      "name": "Web Fundamentals",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        2
+      ],
+      "prerequisites": [
+        "CS101"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "EN112",
+      "name": "Technical Writing",
+      "credits": 2,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        2
+      ],
+      "prerequisites": [
+        "EN101"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "MT113",
+      "name": "Probability",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        2
+      ],
+      "prerequisites": [
+        "MT102"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "HU111",
+      "name": "Civic Studies",
+      "credits": 2,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        2
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS204",
+      "name": "Database Fundamentals",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        3
+      ],
+      "prerequisites": [
+        "CS101"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "MT201",
+      "name": "Numerical Methods",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        3
+      ],
+      "prerequisites": [
+        "MT112"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "HU201",
+      "name": "Entrepreneurship",
+      "credits": 2,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        3
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS214",
+      "name": "Operating Systems",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "CS201"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS215",
+      "name": "Computer Networks",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "CS201"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS216",
+      "name": "Software Design",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "CS111"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "MT212",
+      "name": "Statistical Inference",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "MT113"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "EN212",
+      "name": "Research Communication",
+      "credits": 2,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "EN112"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS301",
+      "name": "Algorithms",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "CS201",
+        "MT101"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS302",
+      "name": "Human Computer Interaction",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "CS216"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS303",
+      "name": "Information Security Practices",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "CS215"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS304",
+      "name": "Data Engineering",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "CS204"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "HU301",
+      "name": "Professional Practice",
+      "credits": 2,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS311",
+      "name": "Distributed Systems",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "CS214",
+        "CS215"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS312",
+      "name": "Cloud Application Design",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "CS216"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "MT311",
+      "name": "Optimization",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "MT212"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "HU311",
+      "name": "Research Methods",
+      "credits": 2,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "EN212"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS401",
+      "name": "Capstone I",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "HU311"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "HU401",
+      "name": "Technology Management",
+      "credits": 2,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS402",
+      "name": "Systems Evaluation",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "CS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS411",
+      "name": "Capstone II",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "CS401"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "HU411",
+      "name": "Technology and Public Policy",
+      "credits": 2,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS412",
+      "name": "Internship Seminar",
+      "credits": 3,
+      "programs": [
+        "BSCS",
+        "BSAI",
+        "BSSE",
+        "BSDS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "HU301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "SE201",
+      "name": "Requirements Engineering",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        3
+      ],
+      "prerequisites": [
+        "CS111"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "SE202",
+      "name": "Software Modeling",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        3
+      ],
+      "prerequisites": [
+        "CS111"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "SE211",
+      "name": "Software Testing",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "SE202"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "SE212",
+      "name": "Configuration Management",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "CS111"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "SE301",
+      "name": "Software Architecture",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "SE202",
+        "CS216"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "SE302",
+      "name": "Quality Assurance",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "SE211"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "SE303",
+      "name": "Agile Delivery",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "SE201"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "SE311",
+      "name": "Continuous Delivery",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "SE212"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "SE312",
+      "name": "Product Analytics",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "SE302"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "SE313",
+      "name": "Mobile Engineering",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "SE301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "SE401",
+      "name": "Software Maintenance",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "SE301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "SE402",
+      "name": "Requirements Validation",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "SE201"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "SE403",
+      "name": "Software Metrics",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "SE302"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "SE411",
+      "name": "Reliability Engineering",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "SE302"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "SE412",
+      "name": "Enterprise Integration",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "SE301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "SE413",
+      "name": "Product Strategy",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "SE303"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS201",
+      "name": "Data Wrangling",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        3
+      ],
+      "prerequisites": [
+        "CS101"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS202",
+      "name": "Data Visualization",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        3
+      ],
+      "prerequisites": [
+        "MT113"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS211",
+      "name": "Statistical Computing",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "DS201",
+        "MT113"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS212",
+      "name": "Spatial Data Analysis",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "DS202"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS301",
+      "name": "Predictive Modeling",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "DS211"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS302",
+      "name": "Time Series Analysis",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "DS211"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS303",
+      "name": "Data Governance",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "CS204"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "DS311",
+      "name": "Causal Inference",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "DS211"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS312",
+      "name": "Data Warehousing",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "CS304"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS313",
+      "name": "Experiment Design",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "MT212"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS401",
+      "name": "Recommender Systems",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "DS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS402",
+      "name": "Scalable Analytics",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "DS312"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS403",
+      "name": "Visual Analytics",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "DS202"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS411",
+      "name": "Responsible Data Science",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "DS303"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS412",
+      "name": "Applied Forecasting",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "DS302"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "DS413",
+      "name": "Analytics Practicum",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "DS313"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "AI214",
+      "name": "Intelligent Agents",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "CS201"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "AI215",
+      "name": "Programming for AI",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        4
+      ],
+      "prerequisites": [
+        "CS111"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "AI301",
+      "name": "Machine Learning",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "MT212",
+        "CS201"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "AI302",
+      "name": "Knowledge Representation",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "AI214"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "AI303",
+      "name": "Natural Language Processing",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "AI215"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "AI311",
+      "name": "Computer Vision",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "AI301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "AI312",
+      "name": "Deep Learning",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "AI301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "AI313",
+      "name": "Multi-Agent Systems",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "AI214"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "AI401",
+      "name": "Retrieval-Augmented Systems",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "AI303"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "AI402",
+      "name": "Interpretable AI",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "AI301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "AI403",
+      "name": "Planning Under Uncertainty",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "AI302"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "AI411",
+      "name": "Robotics",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "AI311"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "code": "AI412",
+      "name": "Applied Agent Evaluation",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "AI313"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "AI413",
+      "name": "Language Model Applications",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "AI401"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "CS305",
+      "name": "Theory of Computation",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "MT101"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "CS306",
+      "name": "Computer Graphics",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        5
+      ],
+      "prerequisites": [
+        "MT112"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS313",
+      "name": "Compiler Construction",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "CS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "CS314",
+      "name": "High Performance Computing",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "CS214"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "CS315",
+      "name": "Applied Graph Algorithms",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        6
+      ],
+      "prerequisites": [
+        "CS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 600,
+          "end": 690
+        }
+      ]
+    },
+    {
+      "code": "CS403",
+      "name": "Systems Programming",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "CS214"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "CS404",
+      "name": "Database Internals",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "CS304"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "CS405",
+      "name": "Pervasive Computing",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "CS215"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "CS413",
+      "name": "Advanced Algorithms",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "CS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "CS414",
+      "name": "Visualization Systems",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "CS306"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "CS415",
+      "name": "Concurrent Programming",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "CS311"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Fri",
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "B",
+          "day": "Tue",
+          "start": 900,
+          "end": 990
+        }
+      ]
+    },
+    {
+      "code": "CS450",
+      "name": "Applied Search Systems",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "CS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "CS451",
+      "name": "Program Analysis",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "CS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "CS452",
+      "name": "Parallel Algorithms",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "CS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "CS453",
+      "name": "Computer Systems Verification",
+      "credits": 3,
+      "programs": [
+        "BSCS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "CS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "AI450",
+      "name": "Explainable AI",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "AI301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "AI451",
+      "name": "Model Evaluation",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "AI301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "AI452",
+      "name": "Machine Learning Operations",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "AI301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "AI453",
+      "name": "Responsible Agent Systems",
+      "credits": 3,
+      "programs": [
+        "BSAI"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "AI301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "SE450",
+      "name": "Software Quality Analytics",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "CS216"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "SE451",
+      "name": "Requirements Engineering Lab",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "CS216"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "SE452",
+      "name": "Release Engineering",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "CS216"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "SE453",
+      "name": "Software Architecture Review",
+      "credits": 3,
+      "programs": [
+        "BSSE"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "CS216"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "DS450",
+      "name": "Applied Forecasting",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "DS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Mon",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Wed",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "DS451",
+      "name": "Data Quality Engineering",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        7
+      ],
+      "prerequisites": [
+        "DS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Tue",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Thu",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "DS452",
+      "name": "Decision Analytics",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "DS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Wed",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Fri",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    },
+    {
+      "code": "DS453",
+      "name": "Statistical Learning Lab",
+      "credits": 3,
+      "programs": [
+        "BSDS"
+      ],
+      "semesters": [
+        8
+      ],
+      "prerequisites": [
+        "DS301"
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "day": "Thu",
+          "start": 660,
+          "end": 750
+        },
+        {
+          "id": "B",
+          "day": "Mon",
+          "start": 780,
+          "end": 870
+        }
+      ]
+    }
+  ]
+}

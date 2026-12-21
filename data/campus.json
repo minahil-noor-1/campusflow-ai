@@ -1,0 +1,265 @@
+{
+  "name": "Cedar Valley University",
+  "map": {
+    "width": 1000,
+    "height": 584
+  },
+  "nodes": {
+    "west_gate": [
+      66,
+      292
+    ],
+    "west_walk": [
+      225,
+      292
+    ],
+    "quad_walk": [
+      480,
+      292
+    ],
+    "east_walk": [
+      744,
+      292
+    ],
+    "east_gate": [
+      931,
+      292
+    ],
+    "finance": [
+      225,
+      216
+    ],
+    "library": [
+      480,
+      216
+    ],
+    "identity": [
+      744,
+      216
+    ],
+    "affairs": [
+      225,
+      370
+    ],
+    "helpdesk": [
+      480,
+      370
+    ],
+    "registrar": [
+      744,
+      370
+    ]
+  },
+  "paths": [
+    [
+      "west_gate",
+      "west_walk"
+    ],
+    [
+      "west_walk",
+      "quad_walk"
+    ],
+    [
+      "quad_walk",
+      "east_walk"
+    ],
+    [
+      "east_walk",
+      "east_gate"
+    ],
+    [
+      "west_walk",
+      "finance"
+    ],
+    [
+      "quad_walk",
+      "library"
+    ],
+    [
+      "east_walk",
+      "identity"
+    ],
+    [
+      "west_walk",
+      "affairs"
+    ],
+    [
+      "quad_walk",
+      "helpdesk"
+    ],
+    [
+      "east_walk",
+      "registrar"
+    ]
+  ],
+  "offices": [
+    {
+      "id": "finance",
+      "name": "Finance",
+      "service": "Fee clearance",
+      "color": "lime",
+      "building": [
+        148,
+        100,
+        154,
+        96
+      ],
+      "direction": -1,
+      "capacity": 2,
+      "duration": [
+        4,
+        7
+      ],
+      "requires": []
+    },
+    {
+      "id": "library",
+      "name": "Library",
+      "service": "Library clearance",
+      "color": "mint",
+      "building": [
+        395,
+        100,
+        170,
+        96
+      ],
+      "direction": -1,
+      "capacity": 2,
+      "duration": [
+        3,
+        6
+      ],
+      "requires": []
+    },
+    {
+      "id": "identity",
+      "name": "ID Centre",
+      "service": "Identity services",
+      "color": "neutral",
+      "building": [
+        671,
+        112,
+        146,
+        84
+      ],
+      "direction": -1,
+      "capacity": 1,
+      "duration": [
+        3,
+        5
+      ],
+      "requires": []
+    },
+    {
+      "id": "affairs",
+      "name": "Student Affairs",
+      "service": "Authorized fee clearance backup",
+      "color": "lime",
+      "building": [
+        145,
+        390,
+        160,
+        94
+      ],
+      "direction": 1,
+      "capacity": 1,
+      "duration": [
+        5,
+        8
+      ],
+      "requires": [],
+      "fulfills": "finance"
+    },
+    {
+      "id": "helpdesk",
+      "name": "IT Helpdesk",
+      "service": "IT support",
+      "color": "neutral",
+      "building": [
+        400,
+        390,
+        160,
+        94
+      ],
+      "direction": 1,
+      "capacity": 1,
+      "duration": [
+        3,
+        5
+      ],
+      "requires": []
+    },
+    {
+      "id": "registrar",
+      "name": "Registrar",
+      "service": "Clearance certificate",
+      "color": "amber",
+      "building": [
+        655,
+        390,
+        178,
+        102
+      ],
+      "direction": 1,
+      "capacity": 2,
+      "duration": [
+        3,
+        6
+      ],
+      "requires": [
+        "finance",
+        "library"
+      ]
+    }
+  ],
+  "workflow": [
+    "finance",
+    "library",
+    "registrar"
+  ],
+  "presets": [
+    {
+      "id": "standard",
+      "name": "Regular arrivals",
+      "students": 14,
+      "description": "Arrivals are spread over the first twelve minutes."
+    },
+    {
+      "id": "peak",
+      "name": "Arrival surge",
+      "students": 26,
+      "description": "Most students arrive together, creating longer queues."
+    }
+  ],
+  "incidents": [
+    {
+      "id": "none",
+      "name": "No disruption",
+      "description": "All scheduled offices remain open."
+    },
+    {
+      "id": "finance_closure",
+      "name": "Finance closure",
+      "office": "finance",
+      "minute": 8,
+      "reopen": 26,
+      "description": "Finance closes at 09:08. Student Affairs can issue fee clearance."
+    },
+    {
+      "id": "library_closure",
+      "name": "Library closure",
+      "office": "library",
+      "minute": 12,
+      "reopen": 31,
+      "description": "Library closes at 09:12 and is scheduled to reopen at 09:31."
+    },
+    {
+      "id": "registrar_closure",
+      "name": "Registrar unavailable",
+      "office": "registrar",
+      "minute": 25,
+      "reopen": null,
+      "description": "Registrar closes at 09:25 for the rest of the run."
+    }
+  ]
+}

@@ -1,0 +1,3846 @@
+{
+  "desks": {
+    "finance": "Finance",
+    "library": "Library",
+    "registrar": "Registrar",
+    "identity": "ID Centre",
+    "advising": "Academic Advising",
+    "instructor": "Instructor",
+    "exams": "Examinations",
+    "aid": "Financial Aid",
+    "housing": "Residence Office",
+    "careers": "Careers",
+    "access": "Accessibility",
+    "transport": "Transport",
+    "helpdesk": "IT Helpdesk",
+    "facilities": "Facilities"
+  },
+  "services": [
+    {
+      "id": "clearance",
+      "name": "Campus clearance",
+      "category": "Records & identity",
+      "description": "Route fee and library clearance to the Registrar.",
+      "route": [
+        "finance",
+        "library",
+        "registrar"
+      ],
+      "target_hours": 72,
+      "terms": [
+        "clearance",
+        "no dues",
+        "graduation clearance"
+      ],
+      "checklist": [
+        "Student reference",
+        "reason for clearance",
+        "term of departure"
+      ]
+    },
+    {
+      "id": "fee_verification",
+      "name": "Fee verification",
+      "category": "Finance & funding",
+      "description": "Ask Finance to check a payment reference.",
+      "route": [
+        "finance"
+      ],
+      "target_hours": 24,
+      "terms": [
+        "fee verification",
+        "verify payment",
+        "fee receipt",
+        "payment reference",
+        "fee",
+        "verify fee",
+        "verify tuition",
+        "fee voucher"
+      ],
+      "checklist": [
+        "Payment reference",
+        "payment date",
+        "fee term"
+      ]
+    },
+    {
+      "id": "id_replacement",
+      "name": "ID card replacement",
+      "category": "Records & identity",
+      "description": "Request a replacement campus ID.",
+      "route": [
+        "identity"
+      ],
+      "target_hours": 48,
+      "terms": [
+        "id card",
+        "student card",
+        "lost card",
+        "damaged card",
+        "replacement id",
+        "lost card"
+      ],
+      "checklist": [
+        "Student reference",
+        "lost or damaged card reason",
+        "last known pickup campus"
+      ]
+    },
+    {
+      "id": "enrollment_letter",
+      "name": "Enrollment letter",
+      "category": "Records & identity",
+      "description": "Request confirmation of enrollment from the Registrar.",
+      "route": [
+        "registrar"
+      ],
+      "target_hours": 48,
+      "terms": [
+        "enrollment letter",
+        "enrolment letter",
+        "bonafide",
+        "proof of enrollment",
+        "enrollment confirmation",
+        "enrolment confirmation"
+      ],
+      "checklist": [
+        "Academic term",
+        "recipient or intended audience",
+        "purpose of the letter"
+      ]
+    },
+    {
+      "id": "consultation",
+      "name": "Course consultation",
+      "category": "Academic support",
+      "description": "Ask an instructor about course content or coursework guidance.",
+      "route": [
+        "instructor"
+      ],
+      "target_hours": 48,
+      "terms": [
+        "course consultation",
+        "coursework",
+        "assignment",
+        "instructor",
+        "teacher",
+        "help session"
+      ],
+      "checklist": [
+        "Course code",
+        "section",
+        "specific question"
+      ]
+    },
+    {
+      "id": "semester_plan",
+      "name": "Semester plan review",
+      "category": "Academic support",
+      "description": "Submit a validated course plan to Academic Advising.",
+      "route": [
+        "advising"
+      ],
+      "target_hours": 72,
+      "terms": [
+        "semester plan",
+        "semester planning",
+        "prerequisite",
+        "credit hours",
+        "timetable"
+      ],
+      "checklist": [
+        "Program and semester",
+        "completed courses",
+        "conflict-free sections"
+      ]
+    },
+    {
+      "id": "transcript",
+      "name": "Transcript request",
+      "category": "Records & identity",
+      "description": "Send a transcript request case to Registrar.",
+      "route": [
+        "registrar"
+      ],
+      "target_hours": 72,
+      "terms": [
+        "transcript",
+        "academic record",
+        "grade report"
+      ],
+      "checklist": [
+        "Student reference",
+        "last attended term",
+        "delivery format",
+        "recipient"
+      ]
+    },
+    {
+      "id": "exam_review",
+      "name": "Exam review",
+      "category": "Exams & assessment",
+      "description": "Send a exam review case to Examinations, then Instructor.",
+      "route": [
+        "exams",
+        "instructor"
+      ],
+      "target_hours": 72,
+      "terms": [
+        "exam review",
+        "recheck",
+        "grade appeal",
+        "marks review",
+        "exam marks"
+      ],
+      "checklist": [
+        "Course code",
+        "assessment date",
+        "published result date",
+        "item to review"
+      ]
+    },
+    {
+      "id": "makeup_exam",
+      "name": "Makeup exam",
+      "category": "Exams & assessment",
+      "description": "Send a makeup exam case to Examinations, then Instructor.",
+      "route": [
+        "exams",
+        "instructor"
+      ],
+      "target_hours": 48,
+      "terms": [
+        "makeup exam",
+        "missed exam",
+        "deferred exam",
+        "make up exam"
+      ],
+      "checklist": [
+        "Course code",
+        "section",
+        "scheduled date",
+        "reason for missing the assessment"
+      ]
+    },
+    {
+      "id": "scholarship",
+      "name": "Scholarship renewal",
+      "category": "Finance & funding",
+      "description": "Send a scholarship renewal case to Financial Aid, then Registrar.",
+      "route": [
+        "aid",
+        "registrar"
+      ],
+      "target_hours": 96,
+      "terms": [
+        "scholarship renewal",
+        "scholarship",
+        "renew funding"
+      ],
+      "checklist": [
+        "Scholarship name",
+        "current term",
+        "latest GPA",
+        "award reference"
+      ]
+    },
+    {
+      "id": "financial_aid",
+      "name": "Financial aid application",
+      "category": "Finance & funding",
+      "description": "Send a financial aid application case to Financial Aid.",
+      "route": [
+        "aid"
+      ],
+      "target_hours": 96,
+      "terms": [
+        "financial aid",
+        "tuition assistance",
+        "bursary",
+        "hardship fund"
+      ],
+      "checklist": [
+        "Funding category",
+        "current term",
+        "reason",
+        "requested fee period"
+      ]
+    },
+    {
+      "id": "payment_plan",
+      "name": "Fee installment plan",
+      "category": "Finance & funding",
+      "description": "Send a fee installment plan case to Finance, then Financial Aid.",
+      "route": [
+        "finance",
+        "aid"
+      ],
+      "target_hours": 72,
+      "terms": [
+        "payment plan",
+        "installment",
+        "instalment",
+        "fee extension"
+      ],
+      "checklist": [
+        "Fee term",
+        "balance reference",
+        "proposed installment dates",
+        "first payment amount"
+      ]
+    },
+    {
+      "id": "hostel",
+      "name": "Hostel application",
+      "category": "Campus services",
+      "description": "Send a hostel application case to Residence Office, then Accessibility.",
+      "route": [
+        "housing",
+        "access"
+      ],
+      "target_hours": 96,
+      "terms": [
+        "hostel application",
+        "hostel room",
+        "dormitory",
+        "residence application",
+        "campus housing"
+      ],
+      "checklist": [
+        "Academic term",
+        "move-in window",
+        "room preference",
+        "student reference"
+      ]
+    },
+    {
+      "id": "hostel_transfer",
+      "name": "Hostel room transfer",
+      "category": "Campus services",
+      "description": "Send a hostel room transfer case to Residence Office.",
+      "route": [
+        "housing"
+      ],
+      "target_hours": 72,
+      "terms": [
+        "hostel transfer",
+        "room transfer",
+        "change room",
+        "room swap"
+      ],
+      "checklist": [
+        "Current building and room",
+        "desired building",
+        "transfer reason",
+        "move dates"
+      ]
+    },
+    {
+      "id": "internship_letter",
+      "name": "Internship letter",
+      "category": "Career & research",
+      "description": "Send a internship letter case to Careers, then Registrar.",
+      "route": [
+        "careers",
+        "registrar"
+      ],
+      "target_hours": 72,
+      "terms": [
+        "internship letter",
+        "internship confirmation",
+        "placement letter"
+      ],
+      "checklist": [
+        "Employer",
+        "placement dates",
+        "role title",
+        "program"
+      ]
+    },
+    {
+      "id": "career_appointment",
+      "name": "Career appointment",
+      "category": "Career & research",
+      "description": "Send a career appointment case to Careers.",
+      "route": [
+        "careers"
+      ],
+      "target_hours": 48,
+      "terms": [
+        "career appointment",
+        "career counseling",
+        "cv review",
+        "mock interview",
+        "career advice"
+      ],
+      "checklist": [
+        "Appointment purpose",
+        "target role or sector",
+        "two available time slots"
+      ]
+    },
+    {
+      "id": "capstone",
+      "name": "Capstone proposal",
+      "category": "Career & research",
+      "description": "Send a capstone proposal case to Academic Advising, then Instructor.",
+      "route": [
+        "advising",
+        "instructor"
+      ],
+      "target_hours": 120,
+      "terms": [
+        "capstone proposal",
+        "capstone",
+        "final year project",
+        "fyp proposal"
+      ],
+      "checklist": [
+        "Working title",
+        "team references",
+        "scope summary",
+        "preferred supervisor area"
+      ]
+    },
+    {
+      "id": "project_supervision",
+      "name": "Supervisor request",
+      "category": "Career & research",
+      "description": "Send a supervisor request case to Instructor, then Academic Advising.",
+      "route": [
+        "instructor",
+        "advising"
+      ],
+      "target_hours": 96,
+      "terms": [
+        "supervisor request",
+        "change supervisor",
+        "project supervision",
+        "supervisor"
+      ],
+      "checklist": [
+        "Project title",
+        "current stage",
+        "research area",
+        "preferred supervisor"
+      ]
+    },
+    {
+      "id": "attendance_review",
+      "name": "Attendance review",
+      "category": "Academic support",
+      "description": "Send a attendance review case to Instructor, then Academic Advising.",
+      "route": [
+        "instructor",
+        "advising"
+      ],
+      "target_hours": 72,
+      "terms": [
+        "attendance review",
+        "missing attendance",
+        "attendance correction",
+        "attendance"
+      ],
+      "checklist": [
+        "Course code",
+        "section",
+        "specific class dates",
+        "reason for correction"
+      ]
+    },
+    {
+      "id": "course_add_drop",
+      "name": "Course add or drop",
+      "category": "Academic support",
+      "description": "Send a course add or drop case to Academic Advising, then Registrar.",
+      "route": [
+        "advising",
+        "registrar"
+      ],
+      "target_hours": 48,
+      "terms": [
+        "add drop",
+        "course drop",
+        "course add",
+        "withdraw course",
+        "switch section"
+      ],
+      "checklist": [
+        "Course code and section",
+        "add/drop request type",
+        "current credit load",
+        "term"
+      ]
+    },
+    {
+      "id": "access_support",
+      "name": "Accessibility support",
+      "category": "Campus services",
+      "description": "Send a accessibility support case to Accessibility, then Academic Advising.",
+      "route": [
+        "access",
+        "advising"
+      ],
+      "target_hours": 72,
+      "terms": [
+        "accessibility support",
+        "accessible classroom",
+        "accessibility",
+        "support accommodation",
+        "accessible route"
+      ],
+      "checklist": [
+        "Barrier or adjustment requested",
+        "affected class or service",
+        "term",
+        "preferred contact method"
+      ]
+    },
+    {
+      "id": "bus_pass",
+      "name": "Campus bus pass",
+      "category": "Campus services",
+      "description": "Send a campus bus pass case to Transport.",
+      "route": [
+        "transport"
+      ],
+      "target_hours": 48,
+      "terms": [
+        "bus pass",
+        "shuttle pass",
+        "bus route",
+        "shuttle route",
+        "transport pass"
+      ],
+      "checklist": [
+        "Preferred route or stop",
+        "travel window",
+        "term",
+        "pass type"
+      ]
+    },
+    {
+      "id": "account_support",
+      "name": "Campus account support",
+      "category": "Campus services",
+      "description": "Send a campus account support case to IT Helpdesk, then ID Centre.",
+      "route": [
+        "helpdesk",
+        "identity"
+      ],
+      "target_hours": 24,
+      "terms": [
+        "campus account",
+        "login help",
+        "portal locked",
+        "account support",
+        "password reset"
+      ],
+      "checklist": [
+        "Affected campus system",
+        "error message",
+        "date and time",
+        "student reference"
+      ]
+    },
+    {
+      "id": "campus_incident",
+      "name": "Facilities report",
+      "category": "Campus services",
+      "description": "Send a facilities report case to Facilities.",
+      "route": [
+        "facilities"
+      ],
+      "target_hours": 24,
+      "terms": [
+        "facilities report",
+        "maintenance",
+        "broken light",
+        "room temperature",
+        "water leak",
+        "broken chair"
+      ],
+      "checklist": [
+        "Campus building and room",
+        "issue type",
+        "when first observed",
+        "access details"
+      ]
+    },
+    {
+      "id": "book_renewal",
+      "name": "Library loan renewal",
+      "category": "Records & identity",
+      "description": "Library checks the loan record and renewal eligibility. Reserved items cannot be renewed until availability is confirmed.",
+      "route": [
+        "library"
+      ],
+      "target_hours": 24,
+      "terms": [
+        "library renewal",
+        "renew book",
+        "extend book loan",
+        "loan extension",
+        "renew borrowed book"
+      ],
+      "checklist": [
+        "Student reference",
+        "book accession number",
+        "current due date"
+      ]
+    },
+    {
+      "id": "library_fine",
+      "name": "Library fine review",
+      "category": "Finance & funding",
+      "description": "Library verifies the checkout and return records before Finance reviews any approved account adjustment.",
+      "route": [
+        "library",
+        "finance"
+      ],
+      "target_hours": 48,
+      "terms": [
+        "library fine",
+        "overdue fine",
+        "book fine",
+        "library charge appeal",
+        "disputed library charge"
+      ],
+      "checklist": [
+        "Student reference",
+        "loan accession number",
+        "fine reference",
+        "reason for dispute"
+      ]
+    },
+    {
+      "id": "degree_correction",
+      "name": "Degree certificate correction",
+      "category": "Records & identity",
+      "description": "Registrar compares the award record; ID Centre verifies identity before the correction is authorized.",
+      "route": [
+        "registrar",
+        "identity"
+      ],
+      "target_hours": 96,
+      "terms": [
+        "degree certificate correction",
+        "diploma name error",
+        "incorrect degree certificate",
+        "degree spelling error"
+      ],
+      "checklist": [
+        "Student reference",
+        "certificate reference",
+        "incorrect printed field",
+        "requested correction"
+      ]
+    },
+    {
+      "id": "leave_request",
+      "name": "Semester leave request",
+      "category": "Academic support",
+      "description": "Academic Advising reviews academic and prerequisite consequences; Registrar records the approved leave period.",
+      "route": [
+        "advising",
+        "registrar"
+      ],
+      "target_hours": 72,
+      "terms": [
+        "semester leave",
+        "leave of absence",
+        "freeze semester",
+        "study break",
+        "suspend studies"
+      ],
+      "checklist": [
+        "Student reference",
+        "requested term",
+        "planned return term",
+        "reason for leave"
+      ]
+    },
+    {
+      "id": "readmission",
+      "name": "Return to study",
+      "category": "Academic support",
+      "description": "Registrar checks the previous enrollment record, then Advising reviews the return study plan.",
+      "route": [
+        "registrar",
+        "advising"
+      ],
+      "target_hours": 96,
+      "terms": [
+        "readmission",
+        "re admission",
+        "return to study",
+        "resume studies",
+        "reactivate enrollment"
+      ],
+      "checklist": [
+        "Student reference",
+        "last enrolled term",
+        "proposed return term",
+        "program"
+      ]
+    },
+    {
+      "id": "exam_conflict",
+      "name": "Exam timetable conflict",
+      "category": "Academic support",
+      "description": "Examinations compares the published examination slots and consults the affected Instructor.",
+      "route": [
+        "exams",
+        "instructor"
+      ],
+      "target_hours": 48,
+      "terms": [
+        "exam clash",
+        "exam conflict",
+        "clashing exams",
+        "overlapping exams",
+        "exam timetable clash"
+      ],
+      "checklist": [
+        "Student reference",
+        "both course codes",
+        "published examination slots",
+        "conflict description"
+      ]
+    },
+    {
+      "id": "lab_access",
+      "name": "Laboratory access request",
+      "category": "Campus life",
+      "description": "Instructor verifies academic need; IT Helpdesk checks account permissions and lab access availability.",
+      "route": [
+        "instructor",
+        "helpdesk"
+      ],
+      "target_hours": 48,
+      "terms": [
+        "lab access",
+        "computer lab access",
+        "research lab permission",
+        "laboratory access",
+        "lab after hours"
+      ],
+      "checklist": [
+        "Student reference",
+        "lab room",
+        "course or supervisor reference",
+        "requested access period"
+      ]
+    },
+    {
+      "id": "wifi_support",
+      "name": "Campus Wi-Fi support",
+      "category": "Campus life",
+      "description": "IT Helpdesk checks network status, device compatibility and account permission without requesting a password.",
+      "route": [
+        "helpdesk"
+      ],
+      "target_hours": 24,
+      "terms": [
+        "wifi support",
+        "wi fi",
+        "wireless network",
+        "campus internet",
+        "eduroam",
+        "wifi connection"
+      ],
+      "checklist": [
+        "Campus account reference",
+        "building or access point",
+        "device type",
+        "error message without password"
+      ]
+    },
+    {
+      "id": "fee_refund",
+      "name": "Tuition refund request",
+      "category": "Finance & funding",
+      "description": "Finance reconciles the payment record; Registrar confirms relevant enrollment changes before a refund decision.",
+      "route": [
+        "finance",
+        "registrar"
+      ],
+      "target_hours": 96,
+      "terms": [
+        "fee refund",
+        "tuition refund",
+        "refund tuition",
+        "duplicate payment refund",
+        "overpaid tuition"
+      ],
+      "checklist": [
+        "Student reference",
+        "payment reference",
+        "amount disputed",
+        "reason for refund"
+      ]
+    },
+    {
+      "id": "event_approval",
+      "name": "Student event approval",
+      "category": "Campus life",
+      "description": "Facilities checks venue availability and capacity; Academic Advising reviews the student society activity plan.",
+      "route": [
+        "facilities",
+        "advising"
+      ],
+      "target_hours": 72,
+      "terms": [
+        "event approval",
+        "venue booking",
+        "student society event",
+        "club event",
+        "book auditorium"
+      ],
+      "checklist": [
+        "Organizer reference",
+        "event title",
+        "proposed date and venue",
+        "estimated attendance"
+      ]
+    },
+    {
+      "id": "equipment_loan",
+      "name": "Equipment checkout",
+      "category": "Campus life",
+      "description": "Instructor verifies academic need; Facilities checks asset availability and records the checkout period.",
+      "route": [
+        "instructor",
+        "facilities"
+      ],
+      "target_hours": 48,
+      "terms": [
+        "equipment loan",
+        "borrow equipment",
+        "camera checkout",
+        "projector loan",
+        "equipment checkout"
+      ],
+      "checklist": [
+        "Student reference",
+        "equipment type",
+        "course or project reference",
+        "return date"
+      ]
+    },
+    {
+      "id": "locker_request",
+      "name": "Campus locker allocation",
+      "category": "Campus life",
+      "description": "Facilities checks available lockers and assigns an eligible location for the requested term.",
+      "route": [
+        "facilities"
+      ],
+      "target_hours": 24,
+      "terms": [
+        "locker allocation",
+        "locker request",
+        "campus locker",
+        "locker key",
+        "assigned locker"
+      ],
+      "checklist": [
+        "Student reference",
+        "preferred building",
+        "requested term",
+        "access requirements"
+      ]
+    }
+  ],
+  "policies": [
+    {
+      "id": "CF-CLR-01",
+      "title": "Campus clearance",
+      "section": "Approval order",
+      "version": "1.0",
+      "service": "clearance",
+      "text": "Finance checks fee status first. Library checks outstanding loans and charges second. The Registrar can close a clearance case after both desks approve. Use the case timeline to see which approval is pending.",
+      "document": "clearance",
+      "intent": "process"
+    },
+    {
+      "id": "CF-CLR-02",
+      "title": "Campus clearance",
+      "section": "Information to provide",
+      "version": "1.0",
+      "service": "clearance",
+      "text": "Submit one clearance request with your student reference and reason for clearance. If a desk requests information, reply on the existing case so your earlier approvals are retained.",
+      "document": "clearance",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF-FEE-01",
+      "title": "Fee verification",
+      "section": "Payment check",
+      "version": "1.0",
+      "service": "fee_verification",
+      "text": "Provide a payment reference, payment date, and fee term to Finance for verification. Use a payment reference rather than bank credentials or card details. The Finance reviewer records a confirmation or requests further information.",
+      "document": "fee_verification",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF-ID-01",
+      "title": "ID card replacement",
+      "section": "Replacement workflow",
+      "version": "1.0",
+      "service": "id_replacement",
+      "text": "For a lost, damaged, or unreadable ID card, submit your student reference and replacement reason to the ID Centre. The reviewer verifies the request and records the collection or follow-up steps in the case.",
+      "document": "id_replacement",
+      "intent": "process"
+    },
+    {
+      "id": "CF-ENR-01",
+      "title": "Enrollment letter",
+      "section": "Letter request",
+      "version": "1.0",
+      "service": "enrollment_letter",
+      "text": "Request an enrollment letter from the Registrar. Include the academic term and purpose of the letter. The reviewer confirms enrollment and records the next step or requests additional details.",
+      "document": "enrollment_letter",
+      "intent": "process"
+    },
+    {
+      "id": "CF-INS-01",
+      "title": "Course consultation",
+      "section": "Instructor response",
+      "version": "1.0",
+      "service": "consultation",
+      "text": "Use Course consultation to ask about coursework, course content, or help sessions. Include the course code and your question. The Instructor desk can reply, ask for clarification, or close the case with an answer.",
+      "document": "consultation",
+      "intent": "process"
+    },
+    {
+      "id": "CF-PLAN-01",
+      "title": "Semester planning rules",
+      "section": "Prerequisites and credit load",
+      "version": "1.0",
+      "service": "semester_plan",
+      "text": "A prerequisite must already appear in completed courses. Selecting a prerequisite and its dependent course in the same plan is insufficient. A plan can carry up to 18 credits. Choose one available section per course.",
+      "document": "semester_plan",
+      "intent": "process"
+    },
+    {
+      "id": "CF-PLAN-02",
+      "title": "Semester planning rules",
+      "section": "Timetable and review",
+      "version": "1.0",
+      "service": "semester_plan",
+      "text": "Two classes conflict when their meeting times overlap on the same day. Adjacent classes are allowed. Submit a valid plan to Academic Advising for review. Approval records an advising decision in CampusFlow.",
+      "document": "semester_plan",
+      "intent": "process"
+    },
+    {
+      "id": "CF-CASE-01",
+      "title": "Case tracking",
+      "section": "Staff decisions",
+      "version": "1.0",
+      "service": null,
+      "text": "Use your case receipt to check the current desk. An approval advances the case to the next desk or resolves it after the last review. A request for information waits for a student reply and then returns to the same desk.",
+      "document": "case_tracking",
+      "intent": "process"
+    },
+    {
+      "id": "CF4-CLEARANCE-01",
+      "title": "Campus clearance",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "clearance",
+      "document": "clearance",
+      "intent": "requirements",
+      "text": "Include student reference, reason for clearance, term of departure."
+    },
+    {
+      "id": "CF4-CLEARANCE-02",
+      "title": "Campus clearance",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "clearance",
+      "document": "clearance",
+      "intent": "process",
+      "text": "Finance confirms the fee status, Library checks outstanding loans, and the Registrar records the final decision."
+    },
+    {
+      "id": "CF4-CLEARANCE-03",
+      "title": "Campus clearance",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "clearance",
+      "document": "clearance",
+      "intent": "deadline",
+      "text": "The demo review target for campus clearance is 72 calendar hours from submission. The case route is Finance, then Library, then Registrar."
+    },
+    {
+      "id": "CF4-CLEARANCE-04",
+      "title": "Campus clearance",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "clearance",
+      "document": "clearance",
+      "intent": "exception",
+      "text": "If a loan remains open, return it and reply to Library on the same case. For a fee discrepancy, supply the payment reference and date to Finance."
+    },
+    {
+      "id": "CF4-CLEARANCE-05",
+      "title": "Campus clearance",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "clearance",
+      "document": "clearance",
+      "intent": "outcome",
+      "text": "The Registrar records the clearance decision after both prior checks pass."
+    },
+    {
+      "id": "CF4-FEE-VERIFICATION-01",
+      "title": "Fee verification",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "fee_verification",
+      "document": "fee_verification",
+      "intent": "requirements",
+      "text": "Include payment reference, payment date, fee term."
+    },
+    {
+      "id": "CF4-FEE-VERIFICATION-02",
+      "title": "Fee verification",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "fee_verification",
+      "document": "fee_verification",
+      "intent": "process",
+      "text": "Finance matches the reference, date and term against the payment ledger. Enter the receipt reference and amount if the ledger entry needs reconciliation."
+    },
+    {
+      "id": "CF4-FEE-VERIFICATION-03",
+      "title": "Fee verification",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "fee_verification",
+      "document": "fee_verification",
+      "intent": "deadline",
+      "text": "The demo review target for fee verification is 24 calendar hours from submission. The case route is Finance."
+    },
+    {
+      "id": "CF4-FEE-VERIFICATION-04",
+      "title": "Fee verification",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "fee_verification",
+      "document": "fee_verification",
+      "intent": "exception",
+      "text": "If a payment was posted against the wrong term, provide both the intended term and the term visible on the statement."
+    },
+    {
+      "id": "CF4-FEE-VERIFICATION-05",
+      "title": "Fee verification",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "fee_verification",
+      "document": "fee_verification",
+      "intent": "outcome",
+      "text": "Finance records a match or asks for a corrected payment reference on the case."
+    },
+    {
+      "id": "CF4-ID-REPLACEMENT-01",
+      "title": "ID card replacement",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "id_replacement",
+      "document": "id_replacement",
+      "intent": "requirements",
+      "text": "Include student reference, lost or damaged card reason, last known pickup campus."
+    },
+    {
+      "id": "CF4-ID-REPLACEMENT-02",
+      "title": "ID card replacement",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "id_replacement",
+      "document": "id_replacement",
+      "intent": "process",
+      "text": "ID Centre checks the student reference and records the collection location and any collection requirements."
+    },
+    {
+      "id": "CF4-ID-REPLACEMENT-03",
+      "title": "ID card replacement",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "id_replacement",
+      "document": "id_replacement",
+      "intent": "deadline",
+      "text": "The demo review target for id card replacement is 48 calendar hours from submission. The case route is ID Centre."
+    },
+    {
+      "id": "CF4-ID-REPLACEMENT-04",
+      "title": "ID card replacement",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "id_replacement",
+      "document": "id_replacement",
+      "intent": "exception",
+      "text": "For a lost card, report the last known location if available. Bring a damaged card to collection when the desk asks for it."
+    },
+    {
+      "id": "CF4-ID-REPLACEMENT-05",
+      "title": "ID card replacement",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "id_replacement",
+      "document": "id_replacement",
+      "intent": "outcome",
+      "text": "The case lists the collection instructions and identifies any remaining identity check."
+    },
+    {
+      "id": "CF4-ENROLLMENT-LETTER-01",
+      "title": "Enrollment letter",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "enrollment_letter",
+      "document": "enrollment_letter",
+      "intent": "requirements",
+      "text": "Include academic term, recipient or intended audience, purpose of the letter."
+    },
+    {
+      "id": "CF4-ENROLLMENT-LETTER-02",
+      "title": "Enrollment letter",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "enrollment_letter",
+      "document": "enrollment_letter",
+      "intent": "process",
+      "text": "The Registrar verifies enrollment for the requested term before confirming the wording and collection process."
+    },
+    {
+      "id": "CF4-ENROLLMENT-LETTER-03",
+      "title": "Enrollment letter",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "enrollment_letter",
+      "document": "enrollment_letter",
+      "intent": "deadline",
+      "text": "The demo review target for enrollment letter is 48 calendar hours from submission. The case route is Registrar."
+    },
+    {
+      "id": "CF4-ENROLLMENT-LETTER-04",
+      "title": "Enrollment letter",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "enrollment_letter",
+      "document": "enrollment_letter",
+      "intent": "exception",
+      "text": "For an external embassy or employer, include the exact recipient name and specify whether a sealed copy is required."
+    },
+    {
+      "id": "CF4-ENROLLMENT-LETTER-05",
+      "title": "Enrollment letter",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "enrollment_letter",
+      "document": "enrollment_letter",
+      "intent": "outcome",
+      "text": "The case records the letter decision and gives a collection or delivery instruction."
+    },
+    {
+      "id": "CF4-CONSULTATION-01",
+      "title": "Course consultation",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "consultation",
+      "document": "consultation",
+      "intent": "requirements",
+      "text": "Include course code, section, specific question."
+    },
+    {
+      "id": "CF4-CONSULTATION-02",
+      "title": "Course consultation",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "consultation",
+      "document": "consultation",
+      "intent": "process",
+      "text": "The Instructor reviews the question and can respond with guidance or suggest an office-hours appointment."
+    },
+    {
+      "id": "CF4-CONSULTATION-03",
+      "title": "Course consultation",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "consultation",
+      "document": "consultation",
+      "intent": "deadline",
+      "text": "The demo review target for course consultation is 48 calendar hours from submission. The case route is Instructor."
+    },
+    {
+      "id": "CF4-CONSULTATION-04",
+      "title": "Course consultation",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "consultation",
+      "document": "consultation",
+      "intent": "exception",
+      "text": "For a deadline or grading issue, include the assessment title and date. For a formal exam recheck, use Exam review."
+    },
+    {
+      "id": "CF4-CONSULTATION-05",
+      "title": "Course consultation",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "consultation",
+      "document": "consultation",
+      "intent": "outcome",
+      "text": "The instructor's written response or agreed appointment appears in the case timeline."
+    },
+    {
+      "id": "CF4-SEMESTER-PLAN-01",
+      "title": "Semester plan review",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "semester_plan",
+      "document": "semester_plan",
+      "intent": "requirements",
+      "text": "Include program and semester, completed courses, conflict-free sections."
+    },
+    {
+      "id": "CF4-SEMESTER-PLAN-02",
+      "title": "Semester plan review",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "semester_plan",
+      "document": "semester_plan",
+      "intent": "process",
+      "text": "Validate prerequisites, one section per course, timetable conflicts and the 18-credit limit before submitting to Advising."
+    },
+    {
+      "id": "CF4-SEMESTER-PLAN-03",
+      "title": "Semester plan review",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "semester_plan",
+      "document": "semester_plan",
+      "intent": "deadline",
+      "text": "The demo review target for semester plan review is 72 calendar hours from submission. The case route is Academic Advising."
+    },
+    {
+      "id": "CF4-SEMESTER-PLAN-04",
+      "title": "Semester plan review",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "semester_plan",
+      "document": "semester_plan",
+      "intent": "exception",
+      "text": "Add completed prerequisite courses in the planner before selecting dependent courses. For a repeat course, select an offered section."
+    },
+    {
+      "id": "CF4-SEMESTER-PLAN-05",
+      "title": "Semester plan review",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "semester_plan",
+      "document": "semester_plan",
+      "intent": "outcome",
+      "text": "Advising records a recommendation. Follow the registration instructions from your institution to enroll."
+    },
+    {
+      "id": "CF4-TRANSCRIPT-01",
+      "title": "Transcript request",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "transcript",
+      "document": "transcript",
+      "intent": "requirements",
+      "text": "Include student reference, last attended term, delivery format, recipient."
+    },
+    {
+      "id": "CF4-TRANSCRIPT-02",
+      "title": "Transcript request",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "transcript",
+      "document": "transcript",
+      "intent": "process",
+      "text": "The Registrar checks the record and whether the recipient needs a digital or sealed transcript."
+    },
+    {
+      "id": "CF4-TRANSCRIPT-03",
+      "title": "Transcript request",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "transcript",
+      "document": "transcript",
+      "intent": "deadline",
+      "text": "The demo review target for transcript request is 72 calendar hours from submission. The case route is Registrar."
+    },
+    {
+      "id": "CF4-TRANSCRIPT-04",
+      "title": "Transcript request",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "transcript",
+      "document": "transcript",
+      "intent": "exception",
+      "text": "A missing grade should be identified by course code and term. The Registrar can hold issuance while the record is corrected."
+    },
+    {
+      "id": "CF4-TRANSCRIPT-05",
+      "title": "Transcript request",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "transcript",
+      "document": "transcript",
+      "intent": "outcome",
+      "text": "The case records an availability date and delivery or pickup method."
+    },
+    {
+      "id": "CF4-EXAM-REVIEW-01",
+      "title": "Exam review",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "exam_review",
+      "document": "exam_review",
+      "intent": "requirements",
+      "text": "Include course code, assessment date, published result date, item to review."
+    },
+    {
+      "id": "CF4-EXAM-REVIEW-02",
+      "title": "Exam review",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "exam_review",
+      "document": "exam_review",
+      "intent": "process",
+      "text": "Examinations checks submission within seven calendar days of result publication. The Instructor reviews the named mark entry or totaling issue."
+    },
+    {
+      "id": "CF4-EXAM-REVIEW-03",
+      "title": "Exam review",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "exam_review",
+      "document": "exam_review",
+      "intent": "deadline",
+      "text": "The demo review target for exam review is 72 calendar hours from submission. The case route is Examinations, then Instructor."
+    },
+    {
+      "id": "CF4-EXAM-REVIEW-04",
+      "title": "Exam review",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "exam_review",
+      "document": "exam_review",
+      "intent": "exception",
+      "text": "Specify the question or missing component. A late submission needs the publication date and a reason for the delay."
+    },
+    {
+      "id": "CF4-EXAM-REVIEW-05",
+      "title": "Exam review",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "exam_review",
+      "document": "exam_review",
+      "intent": "outcome",
+      "text": "The case records whether a correction is warranted and who will update the grade record."
+    },
+    {
+      "id": "CF4-MAKEUP-EXAM-01",
+      "title": "Makeup exam",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "makeup_exam",
+      "document": "makeup_exam",
+      "intent": "requirements",
+      "text": "Include course code, section, scheduled date, reason for missing the assessment."
+    },
+    {
+      "id": "CF4-MAKEUP-EXAM-02",
+      "title": "Makeup exam",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "makeup_exam",
+      "document": "makeup_exam",
+      "intent": "process",
+      "text": "Submit within three calendar days of the missed assessment. Examinations verifies the request before the Instructor checks available sittings."
+    },
+    {
+      "id": "CF4-MAKEUP-EXAM-03",
+      "title": "Makeup exam",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "makeup_exam",
+      "document": "makeup_exam",
+      "intent": "deadline",
+      "text": "The demo review target for makeup exam is 48 calendar hours from submission. The case route is Examinations, then Instructor."
+    },
+    {
+      "id": "CF4-MAKEUP-EXAM-04",
+      "title": "Makeup exam",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "makeup_exam",
+      "document": "makeup_exam",
+      "intent": "exception",
+      "text": "For a timetable conflict, list both course codes and times. For supporting documentation, ask the desk for its approved submission method."
+    },
+    {
+      "id": "CF4-MAKEUP-EXAM-05",
+      "title": "Makeup exam",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "makeup_exam",
+      "document": "makeup_exam",
+      "intent": "outcome",
+      "text": "The decision includes a proposed sitting or advice for the next available assessment."
+    },
+    {
+      "id": "CF4-SCHOLARSHIP-01",
+      "title": "Scholarship renewal",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "scholarship",
+      "document": "scholarship",
+      "intent": "requirements",
+      "text": "Include scholarship name, current term, latest gpa, award reference."
+    },
+    {
+      "id": "CF4-SCHOLARSHIP-02",
+      "title": "Scholarship renewal",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "scholarship",
+      "document": "scholarship",
+      "intent": "process",
+      "text": "Financial Aid checks the award conditions. The Registrar verifies enrollment and the reported academic standing."
+    },
+    {
+      "id": "CF4-SCHOLARSHIP-03",
+      "title": "Scholarship renewal",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "scholarship",
+      "document": "scholarship",
+      "intent": "deadline",
+      "text": "The demo review target for scholarship renewal is 96 calendar hours from submission. The case route is Financial Aid, then Registrar."
+    },
+    {
+      "id": "CF4-SCHOLARSHIP-04",
+      "title": "Scholarship renewal",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "scholarship",
+      "document": "scholarship",
+      "intent": "exception",
+      "text": "If the GPA is under review, state the affected course and the expected decision date. Quote the renewal deadline in your award notice."
+    },
+    {
+      "id": "CF4-SCHOLARSHIP-05",
+      "title": "Scholarship renewal",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "scholarship",
+      "document": "scholarship",
+      "intent": "outcome",
+      "text": "The case records the review outcome and the next step for confirming the renewal."
+    },
+    {
+      "id": "CF4-FINANCIAL-AID-01",
+      "title": "Financial aid application",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "financial_aid",
+      "document": "financial_aid",
+      "intent": "requirements",
+      "text": "Include funding category, current term, reason, requested fee period."
+    },
+    {
+      "id": "CF4-FINANCIAL-AID-02",
+      "title": "Financial aid application",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "financial_aid",
+      "document": "financial_aid",
+      "intent": "process",
+      "text": "Financial Aid checks the application category and sends instructions for submitting evidence through the institution's intake channel."
+    },
+    {
+      "id": "CF4-FINANCIAL-AID-03",
+      "title": "Financial aid application",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "financial_aid",
+      "document": "financial_aid",
+      "intent": "deadline",
+      "text": "The demo review target for financial aid application is 96 calendar hours from submission. The case route is Financial Aid."
+    },
+    {
+      "id": "CF4-FINANCIAL-AID-04",
+      "title": "Financial aid application",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "financial_aid",
+      "document": "financial_aid",
+      "intent": "exception",
+      "text": "For an upcoming fee deadline, give the due date and the current reference. Supply financial documents through the secure channel provided by the desk."
+    },
+    {
+      "id": "CF4-FINANCIAL-AID-05",
+      "title": "Financial aid application",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "financial_aid",
+      "document": "financial_aid",
+      "intent": "outcome",
+      "text": "The desk records eligibility for the next review stage and any remaining evidence request."
+    },
+    {
+      "id": "CF4-PAYMENT-PLAN-01",
+      "title": "Fee installment plan",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "payment_plan",
+      "document": "payment_plan",
+      "intent": "requirements",
+      "text": "Include fee term, balance reference, proposed installment dates, first payment amount."
+    },
+    {
+      "id": "CF4-PAYMENT-PLAN-02",
+      "title": "Fee installment plan",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "payment_plan",
+      "document": "payment_plan",
+      "intent": "process",
+      "text": "Finance checks the outstanding balance. Financial Aid assesses the proposed schedule and confirms the next step."
+    },
+    {
+      "id": "CF4-PAYMENT-PLAN-03",
+      "title": "Fee installment plan",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "payment_plan",
+      "document": "payment_plan",
+      "intent": "deadline",
+      "text": "The demo review target for fee installment plan is 72 calendar hours from submission. The case route is Finance, then Financial Aid."
+    },
+    {
+      "id": "CF4-PAYMENT-PLAN-04",
+      "title": "Fee installment plan",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "payment_plan",
+      "document": "payment_plan",
+      "intent": "exception",
+      "text": "Submit before the voucher due date. For an already overdue balance, include the original date and reason for asking for a revised schedule."
+    },
+    {
+      "id": "CF4-PAYMENT-PLAN-05",
+      "title": "Fee installment plan",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "payment_plan",
+      "document": "payment_plan",
+      "intent": "outcome",
+      "text": "The case records whether the schedule is accepted and which date the first installment would fall due."
+    },
+    {
+      "id": "CF4-HOSTEL-01",
+      "title": "Hostel application",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "hostel",
+      "document": "hostel",
+      "intent": "requirements",
+      "text": "Include academic term, move-in window, room preference, student reference."
+    },
+    {
+      "id": "CF4-HOSTEL-02",
+      "title": "Hostel application",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "hostel",
+      "document": "hostel",
+      "intent": "process",
+      "text": "Residence Office checks availability and the request window. Accessibility verifies any stated accommodation needs or confirms the standard placement route."
+    },
+    {
+      "id": "CF4-HOSTEL-03",
+      "title": "Hostel application",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "hostel",
+      "document": "hostel",
+      "intent": "deadline",
+      "text": "The demo review target for hostel application is 96 calendar hours from submission. The case route is Residence Office, then Accessibility."
+    },
+    {
+      "id": "CF4-HOSTEL-04",
+      "title": "Hostel application",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "hostel",
+      "document": "hostel",
+      "intent": "exception",
+      "text": "If the preferred room is full, state whether a waitlist or shared room is acceptable. Supply accessibility evidence using the desk's designated channel."
+    },
+    {
+      "id": "CF4-HOSTEL-05",
+      "title": "Hostel application",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "hostel",
+      "document": "hostel",
+      "intent": "outcome",
+      "text": "The case records room availability, waitlist position when known, or the next placement step."
+    },
+    {
+      "id": "CF4-HOSTEL-TRANSFER-01",
+      "title": "Hostel room transfer",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "hostel_transfer",
+      "document": "hostel_transfer",
+      "intent": "requirements",
+      "text": "Include current building and room, desired building, transfer reason, move dates."
+    },
+    {
+      "id": "CF4-HOSTEL-TRANSFER-02",
+      "title": "Hostel room transfer",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "hostel_transfer",
+      "document": "hostel_transfer",
+      "intent": "process",
+      "text": "Residence Office checks room availability, move timing and release of the current room."
+    },
+    {
+      "id": "CF4-HOSTEL-TRANSFER-03",
+      "title": "Hostel room transfer",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "hostel_transfer",
+      "document": "hostel_transfer",
+      "intent": "deadline",
+      "text": "The demo review target for hostel room transfer is 72 calendar hours from submission. The case route is Residence Office."
+    },
+    {
+      "id": "CF4-HOSTEL-TRANSFER-04",
+      "title": "Hostel room transfer",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "hostel_transfer",
+      "document": "hostel_transfer",
+      "intent": "exception",
+      "text": "If a swap is proposed, include its reference and ask the other resident to file their own request. For a maintenance fault, file Facilities report."
+    },
+    {
+      "id": "CF4-HOSTEL-TRANSFER-05",
+      "title": "Hostel room transfer",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "hostel_transfer",
+      "document": "hostel_transfer",
+      "intent": "outcome",
+      "text": "The desk records the move window and key return or pickup instructions."
+    },
+    {
+      "id": "CF4-INTERNSHIP-LETTER-01",
+      "title": "Internship letter",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "internship_letter",
+      "document": "internship_letter",
+      "intent": "requirements",
+      "text": "Include employer, placement dates, role title, program."
+    },
+    {
+      "id": "CF4-INTERNSHIP-LETTER-02",
+      "title": "Internship letter",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "internship_letter",
+      "document": "internship_letter",
+      "intent": "process",
+      "text": "Careers checks the placement description. The Registrar verifies the student record before approving the letter request."
+    },
+    {
+      "id": "CF4-INTERNSHIP-LETTER-03",
+      "title": "Internship letter",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "internship_letter",
+      "document": "internship_letter",
+      "intent": "deadline",
+      "text": "The demo review target for internship letter is 72 calendar hours from submission. The case route is Careers, then Registrar."
+    },
+    {
+      "id": "CF4-INTERNSHIP-LETTER-04",
+      "title": "Internship letter",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "internship_letter",
+      "document": "internship_letter",
+      "intent": "exception",
+      "text": "If the employer requires a specific format, give the required fields and submission deadline. Ask the desk where to send the template."
+    },
+    {
+      "id": "CF4-INTERNSHIP-LETTER-05",
+      "title": "Internship letter",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "internship_letter",
+      "document": "internship_letter",
+      "intent": "outcome",
+      "text": "The case records the decision and how to collect the letter."
+    },
+    {
+      "id": "CF4-CAREER-APPOINTMENT-01",
+      "title": "Career appointment",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "career_appointment",
+      "document": "career_appointment",
+      "intent": "requirements",
+      "text": "Include appointment purpose, target role or sector, two available time slots."
+    },
+    {
+      "id": "CF4-CAREER-APPOINTMENT-02",
+      "title": "Career appointment",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "career_appointment",
+      "document": "career_appointment",
+      "intent": "process",
+      "text": "Careers assigns a reviewer for a CV check, interview practice or placement guidance."
+    },
+    {
+      "id": "CF4-CAREER-APPOINTMENT-03",
+      "title": "Career appointment",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "career_appointment",
+      "document": "career_appointment",
+      "intent": "deadline",
+      "text": "The demo review target for career appointment is 48 calendar hours from submission. The case route is Careers."
+    },
+    {
+      "id": "CF4-CAREER-APPOINTMENT-04",
+      "title": "Career appointment",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "career_appointment",
+      "document": "career_appointment",
+      "intent": "exception",
+      "text": "For an interview already scheduled, include the interview date. If neither slot is available, the desk will ask for alternatives."
+    },
+    {
+      "id": "CF4-CAREER-APPOINTMENT-05",
+      "title": "Career appointment",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "career_appointment",
+      "document": "career_appointment",
+      "intent": "outcome",
+      "text": "The case shows a proposed meeting time and what to prepare."
+    },
+    {
+      "id": "CF4-CAPSTONE-01",
+      "title": "Capstone proposal",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "capstone",
+      "document": "capstone",
+      "intent": "requirements",
+      "text": "Include working title, team references, scope summary, preferred supervisor area."
+    },
+    {
+      "id": "CF4-CAPSTONE-02",
+      "title": "Capstone proposal",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "capstone",
+      "document": "capstone",
+      "intent": "process",
+      "text": "Advising checks capstone eligibility. The Instructor evaluates whether the proposed scope and milestones fit the term."
+    },
+    {
+      "id": "CF4-CAPSTONE-03",
+      "title": "Capstone proposal",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "capstone",
+      "document": "capstone",
+      "intent": "deadline",
+      "text": "The demo review target for capstone proposal is 120 calendar hours from submission. The case route is Academic Advising, then Instructor."
+    },
+    {
+      "id": "CF4-CAPSTONE-04",
+      "title": "Capstone proposal",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "capstone",
+      "document": "capstone",
+      "intent": "exception",
+      "text": "If team membership or scope changes, describe the difference on the existing case. List any data or facilities the proposal depends on."
+    },
+    {
+      "id": "CF4-CAPSTONE-05",
+      "title": "Capstone proposal",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "capstone",
+      "document": "capstone",
+      "intent": "outcome",
+      "text": "The case records the review outcome and the revisions required for the next submission."
+    },
+    {
+      "id": "CF4-PROJECT-SUPERVISION-01",
+      "title": "Supervisor request",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "project_supervision",
+      "document": "project_supervision",
+      "intent": "requirements",
+      "text": "Include project title, current stage, research area, preferred supervisor."
+    },
+    {
+      "id": "CF4-PROJECT-SUPERVISION-02",
+      "title": "Supervisor request",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "project_supervision",
+      "document": "project_supervision",
+      "intent": "process",
+      "text": "The Instructor checks fit and availability. Advising confirms the project record and any handover arrangement."
+    },
+    {
+      "id": "CF4-PROJECT-SUPERVISION-03",
+      "title": "Supervisor request",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "project_supervision",
+      "document": "project_supervision",
+      "intent": "deadline",
+      "text": "The demo review target for supervisor request is 96 calendar hours from submission. The case route is Instructor, then Academic Advising."
+    },
+    {
+      "id": "CF4-PROJECT-SUPERVISION-04",
+      "title": "Supervisor request",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "project_supervision",
+      "document": "project_supervision",
+      "intent": "exception",
+      "text": "For a change request, identify current milestones and what has already been approved. Use the case for follow-up confirmation."
+    },
+    {
+      "id": "CF4-PROJECT-SUPERVISION-05",
+      "title": "Supervisor request",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "project_supervision",
+      "document": "project_supervision",
+      "intent": "outcome",
+      "text": "The case records supervision availability and the next meeting or handover step."
+    },
+    {
+      "id": "CF4-ATTENDANCE-REVIEW-01",
+      "title": "Attendance review",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "attendance_review",
+      "document": "attendance_review",
+      "intent": "requirements",
+      "text": "Include course code, section, specific class dates, reason for correction."
+    },
+    {
+      "id": "CF4-ATTENDANCE-REVIEW-02",
+      "title": "Attendance review",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "attendance_review",
+      "document": "attendance_review",
+      "intent": "process",
+      "text": "The Instructor checks class records on the cited dates. Advising reviews the recommendation when eligibility is affected."
+    },
+    {
+      "id": "CF4-ATTENDANCE-REVIEW-03",
+      "title": "Attendance review",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "attendance_review",
+      "document": "attendance_review",
+      "intent": "deadline",
+      "text": "The demo review target for attendance review is 72 calendar hours from submission. The case route is Instructor, then Academic Advising."
+    },
+    {
+      "id": "CF4-ATTENDANCE-REVIEW-04",
+      "title": "Attendance review",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "attendance_review",
+      "document": "attendance_review",
+      "intent": "exception",
+      "text": "For multiple missing dates, list each date and whether the class moved online or changed rooms. Submit within five calendar days of noticing the record."
+    },
+    {
+      "id": "CF4-ATTENDANCE-REVIEW-05",
+      "title": "Attendance review",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "attendance_review",
+      "document": "attendance_review",
+      "intent": "outcome",
+      "text": "The case records which attendance entries will be reviewed or corrected."
+    },
+    {
+      "id": "CF4-COURSE-ADD-DROP-01",
+      "title": "Course add or drop",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "course_add_drop",
+      "document": "course_add_drop",
+      "intent": "requirements",
+      "text": "Include course code and section, add/drop request type, current credit load, term."
+    },
+    {
+      "id": "CF4-COURSE-ADD-DROP-02",
+      "title": "Course add or drop",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "course_add_drop",
+      "document": "course_add_drop",
+      "intent": "process",
+      "text": "Advising checks prerequisites, credit load and timetable. The Registrar checks the change window before recording a decision."
+    },
+    {
+      "id": "CF4-COURSE-ADD-DROP-03",
+      "title": "Course add or drop",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "course_add_drop",
+      "document": "course_add_drop",
+      "intent": "deadline",
+      "text": "The demo review target for course add or drop is 48 calendar hours from submission. The case route is Academic Advising, then Registrar."
+    },
+    {
+      "id": "CF4-COURSE-ADD-DROP-04",
+      "title": "Course add or drop",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "course_add_drop",
+      "document": "course_add_drop",
+      "intent": "exception",
+      "text": "Quote the academic calendar deadline for the selected term. A late change needs a reason and any advising reference."
+    },
+    {
+      "id": "CF4-COURSE-ADD-DROP-05",
+      "title": "Course add or drop",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "course_add_drop",
+      "document": "course_add_drop",
+      "intent": "outcome",
+      "text": "The case records the proposed schedule change and any remaining registration steps."
+    },
+    {
+      "id": "CF4-ACCESS-SUPPORT-01",
+      "title": "Accessibility support",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "access_support",
+      "document": "access_support",
+      "intent": "requirements",
+      "text": "Include barrier or adjustment requested, affected class or service, term, preferred contact method."
+    },
+    {
+      "id": "CF4-ACCESS-SUPPORT-02",
+      "title": "Accessibility support",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "access_support",
+      "document": "access_support",
+      "intent": "process",
+      "text": "Accessibility reviews the requested adjustment. Advising coordinates course-level arrangements when relevant."
+    },
+    {
+      "id": "CF4-ACCESS-SUPPORT-03",
+      "title": "Accessibility support",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "access_support",
+      "document": "access_support",
+      "intent": "deadline",
+      "text": "The demo review target for accessibility support is 72 calendar hours from submission. The case route is Accessibility, then Academic Advising."
+    },
+    {
+      "id": "CF4-ACCESS-SUPPORT-04",
+      "title": "Accessibility support",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "access_support",
+      "document": "access_support",
+      "intent": "exception",
+      "text": "Describe the functional barrier and the location. The desk shares instructions for submitting any supporting documentation separately."
+    },
+    {
+      "id": "CF4-ACCESS-SUPPORT-05",
+      "title": "Accessibility support",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "access_support",
+      "document": "access_support",
+      "intent": "outcome",
+      "text": "The case records approved arrangements or a consultation to agree on implementation."
+    },
+    {
+      "id": "CF4-BUS-PASS-01",
+      "title": "Campus bus pass",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "bus_pass",
+      "document": "bus_pass",
+      "intent": "requirements",
+      "text": "Include preferred route or stop, travel window, term, pass type."
+    },
+    {
+      "id": "CF4-BUS-PASS-02",
+      "title": "Campus bus pass",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "bus_pass",
+      "document": "bus_pass",
+      "intent": "process",
+      "text": "Transport checks route coverage, pickup times and seat availability for the term."
+    },
+    {
+      "id": "CF4-BUS-PASS-03",
+      "title": "Campus bus pass",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "bus_pass",
+      "document": "bus_pass",
+      "intent": "deadline",
+      "text": "The demo review target for campus bus pass is 48 calendar hours from submission. The case route is Transport."
+    },
+    {
+      "id": "CF4-BUS-PASS-04",
+      "title": "Campus bus pass",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "bus_pass",
+      "document": "bus_pass",
+      "intent": "exception",
+      "text": "If the stop is full or unavailable, list a second stop or a different travel time. Report lost passes with the original pass reference."
+    },
+    {
+      "id": "CF4-BUS-PASS-05",
+      "title": "Campus bus pass",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "bus_pass",
+      "document": "bus_pass",
+      "intent": "outcome",
+      "text": "The case records the assigned stop and pass collection or renewal instructions."
+    },
+    {
+      "id": "CF4-ACCOUNT-SUPPORT-01",
+      "title": "Campus account support",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "account_support",
+      "document": "account_support",
+      "intent": "requirements",
+      "text": "Include affected campus system, error message, date and time, student reference."
+    },
+    {
+      "id": "CF4-ACCOUNT-SUPPORT-02",
+      "title": "Campus account support",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "account_support",
+      "document": "account_support",
+      "intent": "process",
+      "text": "IT Helpdesk checks the service report and sends campus recovery instructions. The ID Centre reviews student identity where recovery requires it."
+    },
+    {
+      "id": "CF4-ACCOUNT-SUPPORT-03",
+      "title": "Campus account support",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "account_support",
+      "document": "account_support",
+      "intent": "deadline",
+      "text": "The demo review target for campus account support is 24 calendar hours from submission. The case route is IT Helpdesk, then ID Centre."
+    },
+    {
+      "id": "CF4-ACCOUNT-SUPPORT-04",
+      "title": "Campus account support",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "account_support",
+      "document": "account_support",
+      "intent": "exception",
+      "text": "For a repeated login error, supply the visible error text and time. Use the official campus recovery page for password entry and codes."
+    },
+    {
+      "id": "CF4-ACCOUNT-SUPPORT-05",
+      "title": "Campus account support",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "account_support",
+      "document": "account_support",
+      "intent": "outcome",
+      "text": "The case records the recovery instruction or confirms service restoration."
+    },
+    {
+      "id": "CF4-CAMPUS-INCIDENT-01",
+      "title": "Facilities report",
+      "section": "What to provide",
+      "version": "2.0",
+      "service": "campus_incident",
+      "document": "campus_incident",
+      "intent": "requirements",
+      "text": "Include campus building and room, issue type, when first observed, access details."
+    },
+    {
+      "id": "CF4-CAMPUS-INCIDENT-02",
+      "title": "Facilities report",
+      "section": "Review procedure",
+      "version": "2.0",
+      "service": "campus_incident",
+      "document": "campus_incident",
+      "intent": "process",
+      "text": "Facilities assigns the report to the maintenance team and may ask for exact location details before scheduling the visit."
+    },
+    {
+      "id": "CF4-CAMPUS-INCIDENT-03",
+      "title": "Facilities report",
+      "section": "Turnaround target",
+      "version": "2.0",
+      "service": "campus_incident",
+      "document": "campus_incident",
+      "intent": "deadline",
+      "text": "The demo review target for facilities report is 24 calendar hours from submission. The case route is Facilities."
+    },
+    {
+      "id": "CF4-CAMPUS-INCIDENT-04",
+      "title": "Facilities report",
+      "section": "Exceptions and follow-up",
+      "version": "2.0",
+      "service": "campus_incident",
+      "document": "campus_incident",
+      "intent": "exception",
+      "text": "If the same fault already has a case, add the new observation there. State whether access is limited to certain hours."
+    },
+    {
+      "id": "CF4-CAMPUS-INCIDENT-05",
+      "title": "Facilities report",
+      "section": "Decision and next step",
+      "version": "2.0",
+      "service": "campus_incident",
+      "document": "campus_incident",
+      "intent": "outcome",
+      "text": "The case records the inspection or repair status and any follow-up needed."
+    },
+    {
+      "id": "CF4-EXAM-REVIEW-06",
+      "title": "Exam review",
+      "section": "Submission window",
+      "version": "2.0",
+      "service": "exam_review",
+      "document": "exam_review",
+      "intent": "submission",
+      "text": "Submit a review within seven calendar days of result publication. Include the published result date so Examinations can check the window. For a late request, explain the delay."
+    },
+    {
+      "id": "CF4-MAKEUP-EXAM-06",
+      "title": "Makeup exam",
+      "section": "Submission window",
+      "version": "2.0",
+      "service": "makeup_exam",
+      "document": "makeup_exam",
+      "intent": "submission",
+      "text": "Submit within three calendar days of the missed assessment. Give the scheduled assessment date and explain any delay to Examinations."
+    },
+    {
+      "id": "CF4-ATTENDANCE-REVIEW-06",
+      "title": "Attendance review",
+      "section": "Submission window",
+      "version": "2.0",
+      "service": "attendance_review",
+      "document": "attendance_review",
+      "intent": "submission",
+      "text": "Submit within five calendar days of noticing the attendance record. Include the class dates and section so the Instructor can verify them."
+    },
+    {
+      "id": "CF4-PAYMENT-PLAN-06",
+      "title": "Fee installment plan",
+      "section": "Submission window",
+      "version": "2.0",
+      "service": "payment_plan",
+      "document": "payment_plan",
+      "intent": "submission",
+      "text": "Submit before the fee voucher due date. If the due date passed, include that date and explain why you need a revised installment schedule."
+    },
+    {
+      "id": "CF4-COURSE-ADD-DROP-06",
+      "title": "Course add or drop",
+      "section": "Submission window",
+      "version": "2.0",
+      "service": "course_add_drop",
+      "document": "course_add_drop",
+      "intent": "submission",
+      "text": "The add/drop window comes from the academic calendar for your term. Give the published closing date and any advising reference for a request after that date."
+    },
+    {
+      "id": "CF4-SCHOLARSHIP-06",
+      "title": "Scholarship renewal",
+      "section": "Submission window",
+      "version": "2.0",
+      "service": "scholarship",
+      "document": "scholarship",
+      "intent": "submission",
+      "text": "The award notice provides the renewal deadline. Give that date and the award reference. If grades are pending, include the course and expected decision date."
+    },
+    {
+      "id": "CF4-INTERNSHIP-LETTER-06",
+      "title": "Internship letter",
+      "section": "Submission window",
+      "version": "2.0",
+      "service": "internship_letter",
+      "document": "internship_letter",
+      "intent": "submission",
+      "text": "Include the employer's submission deadline and the proposed placement dates. The demo review target is 72 calendar hours from submission."
+    },
+    {
+      "id": "CF8-BOOK-RENEWAL-01",
+      "title": "Library loan renewal",
+      "section": "What to provide",
+      "version": "1.0",
+      "service": "book_renewal",
+      "text": "Include Student reference, book accession number, current due date.",
+      "document": "book_renewal",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF8-BOOK-RENEWAL-02",
+      "title": "Library loan renewal",
+      "section": "Review procedure",
+      "version": "1.0",
+      "service": "book_renewal",
+      "text": "Library checks the loan record and renewal eligibility. Reserved items cannot be renewed until availability is confirmed.",
+      "document": "book_renewal",
+      "intent": "process"
+    },
+    {
+      "id": "CF8-BOOK-RENEWAL-03",
+      "title": "Library loan renewal",
+      "section": "Turnaround target",
+      "version": "1.0",
+      "service": "book_renewal",
+      "text": "The illustrative review target for library loan renewal is 24 calendar hours from submission. This is a review target, not a guaranteed outcome.",
+      "document": "book_renewal",
+      "intent": "deadline"
+    },
+    {
+      "id": "CF8-BOOK-RENEWAL-04",
+      "title": "Library loan renewal",
+      "section": "Exceptions and follow-up",
+      "version": "1.0",
+      "service": "book_renewal",
+      "text": "If renewal is denied because another reader reserved the book, return it by the existing due date and request a new loan.",
+      "document": "book_renewal",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-BOOK-RENEWAL-05",
+      "title": "Library loan renewal",
+      "section": "Decision and next step",
+      "version": "1.0",
+      "service": "book_renewal",
+      "text": "The librarian confirms the revised due date or explains why the existing date remains.",
+      "document": "book_renewal",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-BOOK-RENEWAL-06",
+      "title": "Library loan renewal",
+      "section": "Important distinction",
+      "version": "1.0",
+      "service": "book_renewal",
+      "text": "Renewal is not a waiver of overdue charges; use Library fine review separately.",
+      "document": "book_renewal",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-LIBRARY-FINE-01",
+      "title": "Library fine review",
+      "section": "What to provide",
+      "version": "1.0",
+      "service": "library_fine",
+      "text": "Include Student reference, loan accession number, fine reference, reason for dispute.",
+      "document": "library_fine",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF8-LIBRARY-FINE-02",
+      "title": "Library fine review",
+      "section": "Review procedure",
+      "version": "1.0",
+      "service": "library_fine",
+      "text": "Library verifies the checkout and return records before Finance reviews any approved account adjustment.",
+      "document": "library_fine",
+      "intent": "process"
+    },
+    {
+      "id": "CF8-LIBRARY-FINE-03",
+      "title": "Library fine review",
+      "section": "Turnaround target",
+      "version": "1.0",
+      "service": "library_fine",
+      "text": "The illustrative review target for library fine review is 48 calendar hours from submission. This is a review target, not a guaranteed outcome.",
+      "document": "library_fine",
+      "intent": "deadline"
+    },
+    {
+      "id": "CF8-LIBRARY-FINE-04",
+      "title": "Library fine review",
+      "section": "Exceptions and follow-up",
+      "version": "1.0",
+      "service": "library_fine",
+      "text": "If no return scan is visible, provide the date and location of return so Library can investigate.",
+      "document": "library_fine",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-LIBRARY-FINE-05",
+      "title": "Library fine review",
+      "section": "Decision and next step",
+      "version": "1.0",
+      "service": "library_fine",
+      "text": "The account changes only after an approved adjustment; an open case does not cancel the charge.",
+      "document": "library_fine",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-LIBRARY-FINE-06",
+      "title": "Library fine review",
+      "section": "Important distinction",
+      "version": "1.0",
+      "service": "library_fine",
+      "text": "Do not pay twice or assume a disputed charge is waived.",
+      "document": "library_fine",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-DEGREE-CORRECTION-01",
+      "title": "Degree certificate correction",
+      "section": "What to provide",
+      "version": "1.0",
+      "service": "degree_correction",
+      "text": "Include Student reference, certificate reference, incorrect printed field, requested correction.",
+      "document": "degree_correction",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF8-DEGREE-CORRECTION-02",
+      "title": "Degree certificate correction",
+      "section": "Review procedure",
+      "version": "1.0",
+      "service": "degree_correction",
+      "text": "Registrar compares the award record; ID Centre verifies identity before the correction is authorized.",
+      "document": "degree_correction",
+      "intent": "process"
+    },
+    {
+      "id": "CF8-DEGREE-CORRECTION-03",
+      "title": "Degree certificate correction",
+      "section": "Turnaround target",
+      "version": "1.0",
+      "service": "degree_correction",
+      "text": "The illustrative review target for degree certificate correction is 96 calendar hours from submission. This is a review target, not a guaranteed outcome.",
+      "document": "degree_correction",
+      "intent": "deadline"
+    },
+    {
+      "id": "CF8-DEGREE-CORRECTION-04",
+      "title": "Degree certificate correction",
+      "section": "Exceptions and follow-up",
+      "version": "1.0",
+      "service": "degree_correction",
+      "text": "A missing original certificate requires a separate identity check; do not upload sensitive documents to this demo.",
+      "document": "degree_correction",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-DEGREE-CORRECTION-05",
+      "title": "Degree certificate correction",
+      "section": "Decision and next step",
+      "version": "1.0",
+      "service": "degree_correction",
+      "text": "The Registrar records the correction decision and collection instructions.",
+      "document": "degree_correction",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-DEGREE-CORRECTION-06",
+      "title": "Degree certificate correction",
+      "section": "Important distinction",
+      "version": "1.0",
+      "service": "degree_correction",
+      "text": "This service corrects issued certificates, not a current enrollment letter or transcript.",
+      "document": "degree_correction",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-LEAVE-REQUEST-01",
+      "title": "Semester leave request",
+      "section": "What to provide",
+      "version": "1.0",
+      "service": "leave_request",
+      "text": "Include Student reference, requested term, planned return term, reason for leave.",
+      "document": "leave_request",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF8-LEAVE-REQUEST-02",
+      "title": "Semester leave request",
+      "section": "Review procedure",
+      "version": "1.0",
+      "service": "leave_request",
+      "text": "Academic Advising reviews academic and prerequisite consequences; Registrar records the approved leave period.",
+      "document": "leave_request",
+      "intent": "process"
+    },
+    {
+      "id": "CF8-LEAVE-REQUEST-03",
+      "title": "Semester leave request",
+      "section": "Turnaround target",
+      "version": "1.0",
+      "service": "leave_request",
+      "text": "The illustrative review target for semester leave request is 72 calendar hours from submission. This is a review target, not a guaranteed outcome.",
+      "document": "leave_request",
+      "intent": "deadline"
+    },
+    {
+      "id": "CF8-LEAVE-REQUEST-04",
+      "title": "Semester leave request",
+      "section": "Exceptions and follow-up",
+      "version": "1.0",
+      "service": "leave_request",
+      "text": "A leave request during an active term may need additional review of enrolled courses and fee obligations.",
+      "document": "leave_request",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-LEAVE-REQUEST-05",
+      "title": "Semester leave request",
+      "section": "Decision and next step",
+      "version": "1.0",
+      "service": "leave_request",
+      "text": "An approval records the leave period and the next step for returning; it is not automatic reenrollment.",
+      "document": "leave_request",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-LEAVE-REQUEST-06",
+      "title": "Semester leave request",
+      "section": "Important distinction",
+      "version": "1.0",
+      "service": "leave_request",
+      "text": "Do not stop attending or change enrollment until an official decision is recorded.",
+      "document": "leave_request",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-READMISSION-01",
+      "title": "Return to study",
+      "section": "What to provide",
+      "version": "1.0",
+      "service": "readmission",
+      "text": "Include Student reference, last enrolled term, proposed return term, program.",
+      "document": "readmission",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF8-READMISSION-02",
+      "title": "Return to study",
+      "section": "Review procedure",
+      "version": "1.0",
+      "service": "readmission",
+      "text": "Registrar checks the previous enrollment record, then Advising reviews the return study plan.",
+      "document": "readmission",
+      "intent": "process"
+    },
+    {
+      "id": "CF8-READMISSION-03",
+      "title": "Return to study",
+      "section": "Turnaround target",
+      "version": "1.0",
+      "service": "readmission",
+      "text": "The illustrative review target for return to study is 96 calendar hours from submission. This is a review target, not a guaranteed outcome.",
+      "document": "readmission",
+      "intent": "deadline"
+    },
+    {
+      "id": "CF8-READMISSION-04",
+      "title": "Return to study",
+      "section": "Exceptions and follow-up",
+      "version": "1.0",
+      "service": "readmission",
+      "text": "If the catalog has changed, Advising checks course equivalencies before confirming available courses.",
+      "document": "readmission",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-READMISSION-05",
+      "title": "Return to study",
+      "section": "Decision and next step",
+      "version": "1.0",
+      "service": "readmission",
+      "text": "The decision records whether return to study is approved and any registration requirements.",
+      "document": "readmission",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-READMISSION-06",
+      "title": "Return to study",
+      "section": "Important distinction",
+      "version": "1.0",
+      "service": "readmission",
+      "text": "A return request does not itself register courses; prepare a semester plan after the decision.",
+      "document": "readmission",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-EXAM-CONFLICT-01",
+      "title": "Exam timetable conflict",
+      "section": "What to provide",
+      "version": "1.0",
+      "service": "exam_conflict",
+      "text": "Include Student reference, both course codes, published examination slots, conflict description.",
+      "document": "exam_conflict",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF8-EXAM-CONFLICT-02",
+      "title": "Exam timetable conflict",
+      "section": "Review procedure",
+      "version": "1.0",
+      "service": "exam_conflict",
+      "text": "Examinations compares the published examination slots and consults the affected Instructor.",
+      "document": "exam_conflict",
+      "intent": "process"
+    },
+    {
+      "id": "CF8-EXAM-CONFLICT-03",
+      "title": "Exam timetable conflict",
+      "section": "Turnaround target",
+      "version": "1.0",
+      "service": "exam_conflict",
+      "text": "The illustrative review target for exam timetable conflict is 48 calendar hours from submission. This is a review target, not a guaranteed outcome.",
+      "document": "exam_conflict",
+      "intent": "deadline"
+    },
+    {
+      "id": "CF8-EXAM-CONFLICT-04",
+      "title": "Exam timetable conflict",
+      "section": "Exceptions and follow-up",
+      "version": "1.0",
+      "service": "exam_conflict",
+      "text": "If the clash is not on the published timetable, provide the source of the other appointment for review.",
+      "document": "exam_conflict",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-EXAM-CONFLICT-05",
+      "title": "Exam timetable conflict",
+      "section": "Decision and next step",
+      "version": "1.0",
+      "service": "exam_conflict",
+      "text": "The office confirms the resolution or provides updated examination instructions.",
+      "document": "exam_conflict",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-EXAM-CONFLICT-06",
+      "title": "Exam timetable conflict",
+      "section": "Important distinction",
+      "version": "1.0",
+      "service": "exam_conflict",
+      "text": "Keep both original examination slots available until an official adjustment is issued.",
+      "document": "exam_conflict",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-LAB-ACCESS-01",
+      "title": "Laboratory access request",
+      "section": "What to provide",
+      "version": "1.0",
+      "service": "lab_access",
+      "text": "Include Student reference, lab room, course or supervisor reference, requested access period.",
+      "document": "lab_access",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF8-LAB-ACCESS-02",
+      "title": "Laboratory access request",
+      "section": "Review procedure",
+      "version": "1.0",
+      "service": "lab_access",
+      "text": "Instructor verifies academic need; IT Helpdesk checks account permissions and lab access availability.",
+      "document": "lab_access",
+      "intent": "process"
+    },
+    {
+      "id": "CF8-LAB-ACCESS-03",
+      "title": "Laboratory access request",
+      "section": "Turnaround target",
+      "version": "1.0",
+      "service": "lab_access",
+      "text": "The illustrative review target for laboratory access request is 48 calendar hours from submission. This is a review target, not a guaranteed outcome.",
+      "document": "lab_access",
+      "intent": "deadline"
+    },
+    {
+      "id": "CF8-LAB-ACCESS-04",
+      "title": "Laboratory access request",
+      "section": "Exceptions and follow-up",
+      "version": "1.0",
+      "service": "lab_access",
+      "text": "For access outside scheduled lab hours, specify the time range and supervisor authorization.",
+      "document": "lab_access",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-LAB-ACCESS-05",
+      "title": "Laboratory access request",
+      "section": "Decision and next step",
+      "version": "1.0",
+      "service": "lab_access",
+      "text": "A successful review records the approved lab and access period, subject to room rules.",
+      "document": "lab_access",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-LAB-ACCESS-06",
+      "title": "Laboratory access request",
+      "section": "Important distinction",
+      "version": "1.0",
+      "service": "lab_access",
+      "text": "This is permission to use a lab, not equipment checkout or campus Wi-Fi support.",
+      "document": "lab_access",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-WIFI-SUPPORT-01",
+      "title": "Campus Wi-Fi support",
+      "section": "What to provide",
+      "version": "1.0",
+      "service": "wifi_support",
+      "text": "Include Campus account reference, building or access point, device type, error message without password.",
+      "document": "wifi_support",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF8-WIFI-SUPPORT-02",
+      "title": "Campus Wi-Fi support",
+      "section": "Review procedure",
+      "version": "1.0",
+      "service": "wifi_support",
+      "text": "IT Helpdesk checks network status, device compatibility and account permission without requesting a password.",
+      "document": "wifi_support",
+      "intent": "process"
+    },
+    {
+      "id": "CF8-WIFI-SUPPORT-03",
+      "title": "Campus Wi-Fi support",
+      "section": "Turnaround target",
+      "version": "1.0",
+      "service": "wifi_support",
+      "text": "The illustrative review target for campus wi-fi support is 24 calendar hours from submission. This is a review target, not a guaranteed outcome.",
+      "document": "wifi_support",
+      "intent": "deadline"
+    },
+    {
+      "id": "CF8-WIFI-SUPPORT-04",
+      "title": "Campus Wi-Fi support",
+      "section": "Exceptions and follow-up",
+      "version": "1.0",
+      "service": "wifi_support",
+      "text": "If several devices fail in the same building, report the building so Helpdesk can distinguish an outage from a device issue.",
+      "document": "wifi_support",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-WIFI-SUPPORT-05",
+      "title": "Campus Wi-Fi support",
+      "section": "Decision and next step",
+      "version": "1.0",
+      "service": "wifi_support",
+      "text": "The ticket records troubleshooting steps and whether connection was restored or escalated.",
+      "document": "wifi_support",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-WIFI-SUPPORT-06",
+      "title": "Campus Wi-Fi support",
+      "section": "Important distinction",
+      "version": "1.0",
+      "service": "wifi_support",
+      "text": "Never share Wi-Fi passwords, recovery codes or account credentials in the request.",
+      "document": "wifi_support",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-FEE-REFUND-01",
+      "title": "Tuition refund request",
+      "section": "What to provide",
+      "version": "1.0",
+      "service": "fee_refund",
+      "text": "Include Student reference, payment reference, amount disputed, reason for refund.",
+      "document": "fee_refund",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF8-FEE-REFUND-02",
+      "title": "Tuition refund request",
+      "section": "Review procedure",
+      "version": "1.0",
+      "service": "fee_refund",
+      "text": "Finance reconciles the payment record; Registrar confirms relevant enrollment changes before a refund decision.",
+      "document": "fee_refund",
+      "intent": "process"
+    },
+    {
+      "id": "CF8-FEE-REFUND-03",
+      "title": "Tuition refund request",
+      "section": "Turnaround target",
+      "version": "1.0",
+      "service": "fee_refund",
+      "text": "The illustrative review target for tuition refund request is 96 calendar hours from submission. This is a review target, not a guaranteed outcome.",
+      "document": "fee_refund",
+      "intent": "deadline"
+    },
+    {
+      "id": "CF8-FEE-REFUND-04",
+      "title": "Tuition refund request",
+      "section": "Exceptions and follow-up",
+      "version": "1.0",
+      "service": "fee_refund",
+      "text": "A duplicate payment needs both transaction references, not a screenshot containing full banking information.",
+      "document": "fee_refund",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-FEE-REFUND-05",
+      "title": "Tuition refund request",
+      "section": "Decision and next step",
+      "version": "1.0",
+      "service": "fee_refund",
+      "text": "The decision records whether a refund is approved; processing follows the authorized finance channel.",
+      "document": "fee_refund",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-FEE-REFUND-06",
+      "title": "Tuition refund request",
+      "section": "Important distinction",
+      "version": "1.0",
+      "service": "fee_refund",
+      "text": "A refund request is not confirmation of entitlement or an immediate transfer.",
+      "document": "fee_refund",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-EVENT-APPROVAL-01",
+      "title": "Student event approval",
+      "section": "What to provide",
+      "version": "1.0",
+      "service": "event_approval",
+      "text": "Include Organizer reference, event title, proposed date and venue, estimated attendance.",
+      "document": "event_approval",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF8-EVENT-APPROVAL-02",
+      "title": "Student event approval",
+      "section": "Review procedure",
+      "version": "1.0",
+      "service": "event_approval",
+      "text": "Facilities checks venue availability and capacity; Academic Advising reviews the student society activity plan.",
+      "document": "event_approval",
+      "intent": "process"
+    },
+    {
+      "id": "CF8-EVENT-APPROVAL-03",
+      "title": "Student event approval",
+      "section": "Turnaround target",
+      "version": "1.0",
+      "service": "event_approval",
+      "text": "The illustrative review target for student event approval is 72 calendar hours from submission. This is a review target, not a guaranteed outcome.",
+      "document": "event_approval",
+      "intent": "deadline"
+    },
+    {
+      "id": "CF8-EVENT-APPROVAL-04",
+      "title": "Student event approval",
+      "section": "Exceptions and follow-up",
+      "version": "1.0",
+      "service": "event_approval",
+      "text": "If the venue is booked, propose alternatives including acceptable date and room changes.",
+      "document": "event_approval",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-EVENT-APPROVAL-05",
+      "title": "Student event approval",
+      "section": "Decision and next step",
+      "version": "1.0",
+      "service": "event_approval",
+      "text": "The approval records the authorized venue and period or requests revisions.",
+      "document": "event_approval",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-EVENT-APPROVAL-06",
+      "title": "Student event approval",
+      "section": "Important distinction",
+      "version": "1.0",
+      "service": "event_approval",
+      "text": "A requested venue is not reserved until Facilities confirms availability.",
+      "document": "event_approval",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-EQUIPMENT-LOAN-01",
+      "title": "Equipment checkout",
+      "section": "What to provide",
+      "version": "1.0",
+      "service": "equipment_loan",
+      "text": "Include Student reference, equipment type, course or project reference, return date.",
+      "document": "equipment_loan",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF8-EQUIPMENT-LOAN-02",
+      "title": "Equipment checkout",
+      "section": "Review procedure",
+      "version": "1.0",
+      "service": "equipment_loan",
+      "text": "Instructor verifies academic need; Facilities checks asset availability and records the checkout period.",
+      "document": "equipment_loan",
+      "intent": "process"
+    },
+    {
+      "id": "CF8-EQUIPMENT-LOAN-03",
+      "title": "Equipment checkout",
+      "section": "Turnaround target",
+      "version": "1.0",
+      "service": "equipment_loan",
+      "text": "The illustrative review target for equipment checkout is 48 calendar hours from submission. This is a review target, not a guaranteed outcome.",
+      "document": "equipment_loan",
+      "intent": "deadline"
+    },
+    {
+      "id": "CF8-EQUIPMENT-LOAN-04",
+      "title": "Equipment checkout",
+      "section": "Exceptions and follow-up",
+      "version": "1.0",
+      "service": "equipment_loan",
+      "text": "If the item is unavailable, request an equivalent item or another loan period.",
+      "document": "equipment_loan",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-EQUIPMENT-LOAN-05",
+      "title": "Equipment checkout",
+      "section": "Decision and next step",
+      "version": "1.0",
+      "service": "equipment_loan",
+      "text": "The office records pickup instructions and the expected return date.",
+      "document": "equipment_loan",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-EQUIPMENT-LOAN-06",
+      "title": "Equipment checkout",
+      "section": "Important distinction",
+      "version": "1.0",
+      "service": "equipment_loan",
+      "text": "Report damage at return rather than attempting unauthorized repairs.",
+      "document": "equipment_loan",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-LOCKER-REQUEST-01",
+      "title": "Campus locker allocation",
+      "section": "What to provide",
+      "version": "1.0",
+      "service": "locker_request",
+      "text": "Include Student reference, preferred building, requested term, access requirements.",
+      "document": "locker_request",
+      "intent": "requirements"
+    },
+    {
+      "id": "CF8-LOCKER-REQUEST-02",
+      "title": "Campus locker allocation",
+      "section": "Review procedure",
+      "version": "1.0",
+      "service": "locker_request",
+      "text": "Facilities checks available lockers and assigns an eligible location for the requested term.",
+      "document": "locker_request",
+      "intent": "process"
+    },
+    {
+      "id": "CF8-LOCKER-REQUEST-03",
+      "title": "Campus locker allocation",
+      "section": "Turnaround target",
+      "version": "1.0",
+      "service": "locker_request",
+      "text": "The illustrative review target for campus locker allocation is 24 calendar hours from submission. This is a review target, not a guaranteed outcome.",
+      "document": "locker_request",
+      "intent": "deadline"
+    },
+    {
+      "id": "CF8-LOCKER-REQUEST-04",
+      "title": "Campus locker allocation",
+      "section": "Exceptions and follow-up",
+      "version": "1.0",
+      "service": "locker_request",
+      "text": "If a locker key is lost, report the assigned locker reference; do not attempt to force entry.",
+      "document": "locker_request",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-LOCKER-REQUEST-05",
+      "title": "Campus locker allocation",
+      "section": "Decision and next step",
+      "version": "1.0",
+      "service": "locker_request",
+      "text": "The result records an assignment and collection procedure or the waiting-list status.",
+      "document": "locker_request",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-LOCKER-REQUEST-06",
+      "title": "Campus locker allocation",
+      "section": "Important distinction",
+      "version": "1.0",
+      "service": "locker_request",
+      "text": "Assignments are term-specific and may need renewal when the term ends.",
+      "document": "locker_request",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-CLEARANCE-FAQ-01",
+      "title": "Campus clearance · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "clearance",
+      "text": "Clearance cannot be issued while an outstanding library loan remains. Return the item or resolve the library charge, then request review of the existing case.",
+      "document": "clearance_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-CLEARANCE-FAQ-02",
+      "title": "Campus clearance · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "clearance",
+      "text": "If a finance receipt was posted after submission, reply to the active desk with its reference instead of creating another clearance case.",
+      "document": "clearance_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-FEE-VERIFICATION-FAQ-01",
+      "title": "Fee verification · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "fee_verification",
+      "text": "If a transfer appears twice, include both transaction references and ask Finance to reconcile the ledger; do not send bank passwords or full account numbers.",
+      "document": "fee_verification_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-FEE-VERIFICATION-FAQ-02",
+      "title": "Fee verification · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "fee_verification",
+      "text": "A changed payment status should be checked using the case timeline and the school account record; a submitted receipt is not approval.",
+      "document": "fee_verification_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-ID-REPLACEMENT-FAQ-01",
+      "title": "ID card replacement · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "id_replacement",
+      "text": "For a damaged card, keep the old card for the ID Centre to inspect. Do not share a photo of the card containing a barcode in this demo.",
+      "document": "id_replacement_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-ID-REPLACEMENT-FAQ-02",
+      "title": "ID card replacement · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "id_replacement",
+      "text": "A lost card should be reported promptly so the ID Centre can review access implications and issue collection instructions.",
+      "document": "id_replacement_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-ENROLLMENT-LETTER-FAQ-01",
+      "title": "Enrollment letter · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "enrollment_letter",
+      "text": "Specify the intended recipient and purpose, such as an employer or scholarship office, so Registrar can select the appropriate confirmation wording.",
+      "document": "enrollment_letter_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-ENROLLMENT-LETTER-FAQ-02",
+      "title": "Enrollment letter · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "enrollment_letter",
+      "text": "A letter for a future term cannot establish current enrollment until the enrollment record is active.",
+      "document": "enrollment_letter_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-CONSULTATION-FAQ-01",
+      "title": "Course consultation · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "consultation",
+      "text": "Provide the topic and two possible meeting windows; the instructor can suggest an alternative if neither is available.",
+      "document": "consultation_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-CONSULTATION-FAQ-02",
+      "title": "Course consultation · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "consultation",
+      "text": "A consultation is academic support, not an automatic extension or grade adjustment.",
+      "document": "consultation_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-SEMESTER-PLAN-FAQ-01",
+      "title": "Semester plan review · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "semester_plan",
+      "text": "A course taken in the same proposed semester does not count as a completed prerequisite; revise the plan or provide the real completed-course record.",
+      "document": "semester_plan_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-SEMESTER-PLAN-FAQ-02",
+      "title": "Semester plan review · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "semester_plan",
+      "text": "If two sections overlap, select another section and revalidate the full credit load before submitting to Advising.",
+      "document": "semester_plan_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-TRANSCRIPT-FAQ-01",
+      "title": "Transcript request · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "transcript",
+      "text": "Specify the recipient and whether a sealed or digital copy is requested; Registrar will confirm the available delivery method.",
+      "document": "transcript_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-TRANSCRIPT-FAQ-02",
+      "title": "Transcript request · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "transcript",
+      "text": "If a grade is still pending, the transcript may omit it until the academic record is finalized.",
+      "document": "transcript_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-EXAM-REVIEW-FAQ-01",
+      "title": "Exam review · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "exam_review",
+      "text": "Name the item number or totaling concern; the review is limited to the recorded assessment and does not imply an automatic grade increase.",
+      "document": "exam_review_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-EXAM-REVIEW-FAQ-02",
+      "title": "Exam review · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "exam_review",
+      "text": "If an assessment is not yet published, wait for the posted result before calculating the existing submission window.",
+      "document": "exam_review_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-MAKEUP-EXAM-FAQ-01",
+      "title": "Makeup exam · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "makeup_exam",
+      "text": "Provide the affected assessment reference and reason for absence. Examinations can request supporting information before approving a replacement sitting.",
+      "document": "makeup_exam_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-MAKEUP-EXAM-FAQ-02",
+      "title": "Makeup exam · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "makeup_exam",
+      "text": "Do not assume a new sitting has been scheduled merely because the request was submitted; check the confirmed decision.",
+      "document": "makeup_exam_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-SCHOLARSHIP-FAQ-01",
+      "title": "Scholarship renewal · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "scholarship",
+      "text": "Identify the award and renewal term rather than submitting a new aid application. Registrar confirms the required enrollment status in the review.",
+      "document": "scholarship_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-SCHOLARSHIP-FAQ-02",
+      "title": "Scholarship renewal · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "scholarship",
+      "text": "A renewal submitted before the academic record is updated may remain pending while the relevant status is checked.",
+      "document": "scholarship_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-FINANCIAL-AID-FAQ-01",
+      "title": "Financial aid application · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "financial_aid",
+      "text": "Describe the change in financial circumstances and the term of support requested; avoid submitting bank account numbers or identifying documents to this demo.",
+      "document": "financial_aid_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-FINANCIAL-AID-FAQ-02",
+      "title": "Financial aid application · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "financial_aid",
+      "text": "The office reviews the application against available funding; submission does not promise that an award will be made.",
+      "document": "financial_aid_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-PAYMENT-PLAN-FAQ-01",
+      "title": "Fee installment plan · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "payment_plan",
+      "text": "Include the proposed payment dates and amounts. Finance checks whether the schedule can be supported and Aid reviews relevant circumstances.",
+      "document": "payment_plan_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-PAYMENT-PLAN-FAQ-02",
+      "title": "Fee installment plan · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "payment_plan",
+      "text": "Continue to follow current account instructions until an installment arrangement is formally accepted.",
+      "document": "payment_plan_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-HOSTEL-FAQ-01",
+      "title": "Hostel application · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "hostel",
+      "text": "Specify acceptable residence options and arrival dates so Housing can consider a suitable available room.",
+      "document": "hostel_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-HOSTEL-FAQ-02",
+      "title": "Hostel application · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "hostel",
+      "text": "A waiting-list entry is not an allocation: confirm the room assignment before making arrival arrangements.",
+      "document": "hostel_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-HOSTEL-TRANSFER-FAQ-01",
+      "title": "Hostel room transfer · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "hostel_transfer",
+      "text": "Provide the current room reference, reason for moving and acceptable alternatives. Housing compares availability before offering a transfer.",
+      "document": "hostel_transfer_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-HOSTEL-TRANSFER-FAQ-02",
+      "title": "Hostel room transfer · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "hostel_transfer",
+      "text": "Keep the existing room assignment until the transfer decision and key exchange instructions are confirmed.",
+      "document": "hostel_transfer_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-INTERNSHIP-LETTER-FAQ-01",
+      "title": "Internship letter · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "internship_letter",
+      "text": "State the placement organization, start and end dates, and program requirement; Careers checks these before Registrar prepares the letter.",
+      "document": "internship_letter_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-INTERNSHIP-LETTER-FAQ-02",
+      "title": "Internship letter · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "internship_letter",
+      "text": "If the placement dates change, request an update to the existing letter rather than assuming the previous confirmation covers new dates.",
+      "document": "internship_letter_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-CAREER-APPOINTMENT-FAQ-01",
+      "title": "Career appointment · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "career_appointment",
+      "text": "Specify whether the appointment is for interview practice, application feedback or resume improvement. Careers can prepare the relevant resources.",
+      "document": "career_appointment_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-CAREER-APPOINTMENT-FAQ-02",
+      "title": "Career appointment · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "career_appointment",
+      "text": "Do not include personal contact details from third-party referees in a draft resume shared with the demo.",
+      "document": "career_appointment_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-CAPSTONE-FAQ-01",
+      "title": "Capstone proposal · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "capstone",
+      "text": "Include a problem statement, tentative methods and the project team reference. Advising and the instructor review academic scope before approval.",
+      "document": "capstone_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-CAPSTONE-FAQ-02",
+      "title": "Capstone proposal · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "capstone",
+      "text": "A topic approval is not ethics clearance or permission to collect restricted personal research data.",
+      "document": "capstone_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-PROJECT-SUPERVISION-FAQ-01",
+      "title": "Supervisor request · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "project_supervision",
+      "text": "Include the project topic and current supervision arrangement if a reassignment is requested. The review checks fit and available capacity.",
+      "document": "project_supervision_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-PROJECT-SUPERVISION-FAQ-02",
+      "title": "Supervisor request · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "project_supervision",
+      "text": "A preferred supervisor is not guaranteed; continue existing supervision arrangements until reassignment is approved.",
+      "document": "project_supervision_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-ATTENDANCE-REVIEW-FAQ-01",
+      "title": "Attendance review · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "attendance_review",
+      "text": "Name the exact missed or incorrect attendance entry and class section. The instructor checks the class record before Advising review.",
+      "document": "attendance_review_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-ATTENDANCE-REVIEW-FAQ-02",
+      "title": "Attendance review · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "attendance_review",
+      "text": "If an entry is not published yet, verify its posting date rather than assuming it is recorded as absent.",
+      "document": "attendance_review_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-COURSE-ADD-DROP-FAQ-01",
+      "title": "Course add or drop · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "course_add_drop",
+      "text": "Include the old and proposed course or section codes and a current timetable. Advising checks prerequisites, clash and credit load.",
+      "document": "course_add_drop_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-COURSE-ADD-DROP-FAQ-02",
+      "title": "Course add or drop · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "course_add_drop",
+      "text": "Dropping a prerequisite may affect later planned courses; recheck the entire plan before Registrar records the change.",
+      "document": "course_add_drop_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-ACCESS-SUPPORT-FAQ-01",
+      "title": "Accessibility support · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "access_support",
+      "text": "Describe the access barrier and the practical adjustment requested; the team can discuss alternatives without collecting medical details in this demo.",
+      "document": "access_support_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-ACCESS-SUPPORT-FAQ-02",
+      "title": "Accessibility support · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "access_support",
+      "text": "A classroom accessibility request may involve room allocation review; a pending request is not confirmation that the change has been made.",
+      "document": "access_support_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-BUS-PASS-FAQ-01",
+      "title": "Campus bus pass · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "bus_pass",
+      "text": "Provide preferred route, boarding stop and travel term. Transport checks permit availability and published route options.",
+      "document": "bus_pass_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-BUS-PASS-FAQ-02",
+      "title": "Campus bus pass · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "bus_pass",
+      "text": "If the route changes, request confirmation of the updated boarding stop instead of relying on the previous schedule.",
+      "document": "bus_pass_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-ACCOUNT-SUPPORT-FAQ-01",
+      "title": "Campus account support · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "account_support",
+      "text": "Include the non-sensitive error message, device type and account reference; never provide password, recovery token or multifactor code.",
+      "document": "account_support_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-ACCOUNT-SUPPORT-FAQ-02",
+      "title": "Campus account support · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "account_support",
+      "text": "An account lock may need identity verification; follow the authorized helpdesk reset process rather than sharing credentials.",
+      "document": "account_support_faq",
+      "intent": "outcome"
+    },
+    {
+      "id": "CF8-CAMPUS-INCIDENT-FAQ-01",
+      "title": "Facilities report · practical questions",
+      "section": "Practical case guidance",
+      "version": "1.0",
+      "service": "campus_incident",
+      "text": "Name the building, room and observed issue. Facilities can prioritize the report based on its location and nature.",
+      "document": "campus_incident_faq",
+      "intent": "exception"
+    },
+    {
+      "id": "CF8-CAMPUS-INCIDENT-FAQ-02",
+      "title": "Facilities report · practical questions",
+      "section": "Follow-up and confirmation",
+      "version": "1.0",
+      "service": "campus_incident",
+      "text": "For an immediate hazard, leave the affected area and contact the appropriate campus emergency channel; this demo is not emergency dispatch.",
+      "document": "campus_incident_faq",
+      "intent": "outcome"
+    }
+  ],
+  "documents": [
+    {
+      "id": "clearance",
+      "title": "Campus clearance",
+      "category": "Records & identity",
+      "service": "clearance",
+      "version": "2.0"
+    },
+    {
+      "id": "fee_verification",
+      "title": "Fee verification",
+      "category": "Finance & funding",
+      "service": "fee_verification",
+      "version": "2.0"
+    },
+    {
+      "id": "id_replacement",
+      "title": "ID card replacement",
+      "category": "Records & identity",
+      "service": "id_replacement",
+      "version": "2.0"
+    },
+    {
+      "id": "enrollment_letter",
+      "title": "Enrollment letter",
+      "category": "Records & identity",
+      "service": "enrollment_letter",
+      "version": "2.0"
+    },
+    {
+      "id": "consultation",
+      "title": "Course consultation",
+      "category": "Academic support",
+      "service": "consultation",
+      "version": "2.0"
+    },
+    {
+      "id": "semester_plan",
+      "title": "Semester plan review",
+      "category": "Academic support",
+      "service": "semester_plan",
+      "version": "2.0"
+    },
+    {
+      "id": "transcript",
+      "title": "Transcript request",
+      "category": "Records & identity",
+      "service": "transcript",
+      "version": "2.0"
+    },
+    {
+      "id": "exam_review",
+      "title": "Exam review",
+      "category": "Exams & assessment",
+      "service": "exam_review",
+      "version": "2.0"
+    },
+    {
+      "id": "makeup_exam",
+      "title": "Makeup exam",
+      "category": "Exams & assessment",
+      "service": "makeup_exam",
+      "version": "2.0"
+    },
+    {
+      "id": "scholarship",
+      "title": "Scholarship renewal",
+      "category": "Finance & funding",
+      "service": "scholarship",
+      "version": "2.0"
+    },
+    {
+      "id": "financial_aid",
+      "title": "Financial aid application",
+      "category": "Finance & funding",
+      "service": "financial_aid",
+      "version": "2.0"
+    },
+    {
+      "id": "payment_plan",
+      "title": "Fee installment plan",
+      "category": "Finance & funding",
+      "service": "payment_plan",
+      "version": "2.0"
+    },
+    {
+      "id": "hostel",
+      "title": "Hostel application",
+      "category": "Campus services",
+      "service": "hostel",
+      "version": "2.0"
+    },
+    {
+      "id": "hostel_transfer",
+      "title": "Hostel room transfer",
+      "category": "Campus services",
+      "service": "hostel_transfer",
+      "version": "2.0"
+    },
+    {
+      "id": "internship_letter",
+      "title": "Internship letter",
+      "category": "Career & research",
+      "service": "internship_letter",
+      "version": "2.0"
+    },
+    {
+      "id": "career_appointment",
+      "title": "Career appointment",
+      "category": "Career & research",
+      "service": "career_appointment",
+      "version": "2.0"
+    },
+    {
+      "id": "capstone",
+      "title": "Capstone proposal",
+      "category": "Career & research",
+      "service": "capstone",
+      "version": "2.0"
+    },
+    {
+      "id": "project_supervision",
+      "title": "Supervisor request",
+      "category": "Career & research",
+      "service": "project_supervision",
+      "version": "2.0"
+    },
+    {
+      "id": "attendance_review",
+      "title": "Attendance review",
+      "category": "Academic support",
+      "service": "attendance_review",
+      "version": "2.0"
+    },
+    {
+      "id": "course_add_drop",
+      "title": "Course add or drop",
+      "category": "Academic support",
+      "service": "course_add_drop",
+      "version": "2.0"
+    },
+    {
+      "id": "access_support",
+      "title": "Accessibility support",
+      "category": "Campus services",
+      "service": "access_support",
+      "version": "2.0"
+    },
+    {
+      "id": "bus_pass",
+      "title": "Campus bus pass",
+      "category": "Campus services",
+      "service": "bus_pass",
+      "version": "2.0"
+    },
+    {
+      "id": "account_support",
+      "title": "Campus account support",
+      "category": "Campus services",
+      "service": "account_support",
+      "version": "2.0"
+    },
+    {
+      "id": "campus_incident",
+      "title": "Facilities report",
+      "category": "Campus services",
+      "service": "campus_incident",
+      "version": "2.0"
+    },
+    {
+      "id": "case_tracking",
+      "title": "Case tracking",
+      "category": "Records & identity",
+      "service": null,
+      "version": "1.0"
+    },
+    {
+      "id": "book_renewal",
+      "title": "Library loan renewal",
+      "category": "Records & identity",
+      "service": "book_renewal",
+      "version": "1.0"
+    },
+    {
+      "id": "library_fine",
+      "title": "Library fine review",
+      "category": "Finance & funding",
+      "service": "library_fine",
+      "version": "1.0"
+    },
+    {
+      "id": "degree_correction",
+      "title": "Degree certificate correction",
+      "category": "Records & identity",
+      "service": "degree_correction",
+      "version": "1.0"
+    },
+    {
+      "id": "leave_request",
+      "title": "Semester leave request",
+      "category": "Academic support",
+      "service": "leave_request",
+      "version": "1.0"
+    },
+    {
+      "id": "readmission",
+      "title": "Return to study",
+      "category": "Academic support",
+      "service": "readmission",
+      "version": "1.0"
+    },
+    {
+      "id": "exam_conflict",
+      "title": "Exam timetable conflict",
+      "category": "Academic support",
+      "service": "exam_conflict",
+      "version": "1.0"
+    },
+    {
+      "id": "lab_access",
+      "title": "Laboratory access request",
+      "category": "Campus life",
+      "service": "lab_access",
+      "version": "1.0"
+    },
+    {
+      "id": "wifi_support",
+      "title": "Campus Wi-Fi support",
+      "category": "Campus life",
+      "service": "wifi_support",
+      "version": "1.0"
+    },
+    {
+      "id": "fee_refund",
+      "title": "Tuition refund request",
+      "category": "Finance & funding",
+      "service": "fee_refund",
+      "version": "1.0"
+    },
+    {
+      "id": "event_approval",
+      "title": "Student event approval",
+      "category": "Campus life",
+      "service": "event_approval",
+      "version": "1.0"
+    },
+    {
+      "id": "equipment_loan",
+      "title": "Equipment checkout",
+      "category": "Campus life",
+      "service": "equipment_loan",
+      "version": "1.0"
+    },
+    {
+      "id": "locker_request",
+      "title": "Campus locker allocation",
+      "category": "Campus life",
+      "service": "locker_request",
+      "version": "1.0"
+    },
+    {
+      "id": "clearance_faq",
+      "title": "Campus clearance · practical questions",
+      "category": "Records & identity",
+      "service": "clearance",
+      "version": "1.0"
+    },
+    {
+      "id": "fee_verification_faq",
+      "title": "Fee verification · practical questions",
+      "category": "Finance & funding",
+      "service": "fee_verification",
+      "version": "1.0"
+    },
+    {
+      "id": "id_replacement_faq",
+      "title": "ID card replacement · practical questions",
+      "category": "Records & identity",
+      "service": "id_replacement",
+      "version": "1.0"
+    },
+    {
+      "id": "enrollment_letter_faq",
+      "title": "Enrollment letter · practical questions",
+      "category": "Records & identity",
+      "service": "enrollment_letter",
+      "version": "1.0"
+    },
+    {
+      "id": "consultation_faq",
+      "title": "Course consultation · practical questions",
+      "category": "Academic support",
+      "service": "consultation",
+      "version": "1.0"
+    },
+    {
+      "id": "semester_plan_faq",
+      "title": "Semester plan review · practical questions",
+      "category": "Academic support",
+      "service": "semester_plan",
+      "version": "1.0"
+    },
+    {
+      "id": "transcript_faq",
+      "title": "Transcript request · practical questions",
+      "category": "Records & identity",
+      "service": "transcript",
+      "version": "1.0"
+    },
+    {
+      "id": "exam_review_faq",
+      "title": "Exam review · practical questions",
+      "category": "Exams & assessment",
+      "service": "exam_review",
+      "version": "1.0"
+    },
+    {
+      "id": "makeup_exam_faq",
+      "title": "Makeup exam · practical questions",
+      "category": "Exams & assessment",
+      "service": "makeup_exam",
+      "version": "1.0"
+    },
+    {
+      "id": "scholarship_faq",
+      "title": "Scholarship renewal · practical questions",
+      "category": "Finance & funding",
+      "service": "scholarship",
+      "version": "1.0"
+    },
+    {
+      "id": "financial_aid_faq",
+      "title": "Financial aid application · practical questions",
+      "category": "Finance & funding",
+      "service": "financial_aid",
+      "version": "1.0"
+    },
+    {
+      "id": "payment_plan_faq",
+      "title": "Fee installment plan · practical questions",
+      "category": "Finance & funding",
+      "service": "payment_plan",
+      "version": "1.0"
+    },
+    {
+      "id": "hostel_faq",
+      "title": "Hostel application · practical questions",
+      "category": "Campus services",
+      "service": "hostel",
+      "version": "1.0"
+    },
+    {
+      "id": "hostel_transfer_faq",
+      "title": "Hostel room transfer · practical questions",
+      "category": "Campus services",
+      "service": "hostel_transfer",
+      "version": "1.0"
+    },
+    {
+      "id": "internship_letter_faq",
+      "title": "Internship letter · practical questions",
+      "category": "Career & research",
+      "service": "internship_letter",
+      "version": "1.0"
+    },
+    {
+      "id": "career_appointment_faq",
+      "title": "Career appointment · practical questions",
+      "category": "Career & research",
+      "service": "career_appointment",
+      "version": "1.0"
+    },
+    {
+      "id": "capstone_faq",
+      "title": "Capstone proposal · practical questions",
+      "category": "Career & research",
+      "service": "capstone",
+      "version": "1.0"
+    },
+    {
+      "id": "project_supervision_faq",
+      "title": "Supervisor request · practical questions",
+      "category": "Career & research",
+      "service": "project_supervision",
+      "version": "1.0"
+    },
+    {
+      "id": "attendance_review_faq",
+      "title": "Attendance review · practical questions",
+      "category": "Academic support",
+      "service": "attendance_review",
+      "version": "1.0"
+    },
+    {
+      "id": "course_add_drop_faq",
+      "title": "Course add or drop · practical questions",
+      "category": "Academic support",
+      "service": "course_add_drop",
+      "version": "1.0"
+    },
+    {
+      "id": "access_support_faq",
+      "title": "Accessibility support · practical questions",
+      "category": "Campus services",
+      "service": "access_support",
+      "version": "1.0"
+    },
+    {
+      "id": "bus_pass_faq",
+      "title": "Campus bus pass · practical questions",
+      "category": "Campus services",
+      "service": "bus_pass",
+      "version": "1.0"
+    },
+    {
+      "id": "account_support_faq",
+      "title": "Campus account support · practical questions",
+      "category": "Campus services",
+      "service": "account_support",
+      "version": "1.0"
+    },
+    {
+      "id": "campus_incident_faq",
+      "title": "Facilities report · practical questions",
+      "category": "Campus services",
+      "service": "campus_incident",
+      "version": "1.0"
+    }
+  ]
+}

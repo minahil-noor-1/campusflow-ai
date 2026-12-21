@@ -1,0 +1,1252 @@
+{
+  "version": "phase8-1",
+  "description": "Authored offline prototype exemplars, distinct from diagnostic fixtures. Fictional English requests; not collected student data.",
+  "examples": [
+    {
+      "id": "TR-clearance-01",
+      "service": "clearance",
+      "text": "degree completion final signatures"
+    },
+    {
+      "id": "TR-clearance-02",
+      "service": "clearance",
+      "text": "leave institution after clearing dues"
+    },
+    {
+      "id": "TR-clearance-03",
+      "service": "clearance",
+      "text": "library and accounts sign-off"
+    },
+    {
+      "id": "TR-clearance-04",
+      "service": "clearance",
+      "text": "final departure formalities"
+    },
+    {
+      "id": "TR-clearance-05",
+      "service": "clearance",
+      "text": "graduation no outstanding obligations"
+    },
+    {
+      "id": "TR-fee_verification-01",
+      "service": "fee_verification",
+      "text": "payment already paid not credited"
+    },
+    {
+      "id": "TR-fee_verification-02",
+      "service": "fee_verification",
+      "text": "tuition transaction not reflected in account"
+    },
+    {
+      "id": "TR-fee_verification-03",
+      "service": "fee_verification",
+      "text": "bank deposit receipt confirmation"
+    },
+    {
+      "id": "TR-fee_verification-04",
+      "service": "fee_verification",
+      "text": "reconcile paid amount in ledger"
+    },
+    {
+      "id": "TR-fee_verification-05",
+      "service": "fee_verification",
+      "text": "tuition voucher marked outstanding"
+    },
+    {
+      "id": "TR-id_replacement-01",
+      "service": "id_replacement",
+      "text": "identification badge missing"
+    },
+    {
+      "id": "TR-id_replacement-02",
+      "service": "id_replacement",
+      "text": "replace broken university identity pass"
+    },
+    {
+      "id": "TR-id_replacement-03",
+      "service": "id_replacement",
+      "text": "card theft or damaged chip"
+    },
+    {
+      "id": "TR-id_replacement-04",
+      "service": "id_replacement",
+      "text": "campus identity credential replacement"
+    },
+    {
+      "id": "TR-id_replacement-05",
+      "service": "id_replacement",
+      "text": "new student identification card after loss"
+    },
+    {
+      "id": "TR-enrollment_letter-01",
+      "service": "enrollment_letter",
+      "text": "proof of current registration"
+    },
+    {
+      "id": "TR-enrollment_letter-02",
+      "service": "enrollment_letter",
+      "text": "certificate of student status"
+    },
+    {
+      "id": "TR-enrollment_letter-03",
+      "service": "enrollment_letter",
+      "text": "enrolment confirmation for third party"
+    },
+    {
+      "id": "TR-enrollment_letter-04",
+      "service": "enrollment_letter",
+      "text": "bonafide student verification"
+    },
+    {
+      "id": "TR-enrollment_letter-05",
+      "service": "enrollment_letter",
+      "text": "letter verifying active studies"
+    },
+    {
+      "id": "TR-consultation-01",
+      "service": "consultation",
+      "text": "book meeting for help with module concepts"
+    },
+    {
+      "id": "TR-consultation-02",
+      "service": "consultation",
+      "text": "discuss academic work with lecturer"
+    },
+    {
+      "id": "TR-consultation-03",
+      "service": "consultation",
+      "text": "clarify course topic with professor"
+    },
+    {
+      "id": "TR-consultation-04",
+      "service": "consultation",
+      "text": "office hours to ask subject questions"
+    },
+    {
+      "id": "TR-consultation-05",
+      "service": "consultation",
+      "text": "tutorial assistance with class exercise"
+    },
+    {
+      "id": "TR-semester_plan-01",
+      "service": "semester_plan",
+      "text": "choose units for upcoming term"
+    },
+    {
+      "id": "TR-semester_plan-02",
+      "service": "semester_plan",
+      "text": "plan subject selection credit limits"
+    },
+    {
+      "id": "TR-semester_plan-03",
+      "service": "semester_plan",
+      "text": "check prerequisites and class clashes"
+    },
+    {
+      "id": "TR-semester_plan-04",
+      "service": "semester_plan",
+      "text": "academic registration advice"
+    },
+    {
+      "id": "TR-semester_plan-05",
+      "service": "semester_plan",
+      "text": "next term study schedule planning"
+    },
+    {
+      "id": "TR-transcript-01",
+      "service": "transcript",
+      "text": "official complete list of results"
+    },
+    {
+      "id": "TR-transcript-02",
+      "service": "transcript",
+      "text": "record of grades for external institution"
+    },
+    {
+      "id": "TR-transcript-03",
+      "service": "transcript",
+      "text": "academic transcript document"
+    },
+    {
+      "id": "TR-transcript-04",
+      "service": "transcript",
+      "text": "certified academic history"
+    },
+    {
+      "id": "TR-transcript-05",
+      "service": "transcript",
+      "text": "send official marks to admissions"
+    },
+    {
+      "id": "TR-exam_review-01",
+      "service": "exam_review",
+      "text": "challenge marking of assessed paper"
+    },
+    {
+      "id": "TR-exam_review-02",
+      "service": "exam_review",
+      "text": "assessment score reconsideration"
+    },
+    {
+      "id": "TR-exam_review-03",
+      "service": "exam_review",
+      "text": "check totaling mistake in published grade"
+    },
+    {
+      "id": "TR-exam_review-04",
+      "service": "exam_review",
+      "text": "review assessment grading error"
+    },
+    {
+      "id": "TR-exam_review-05",
+      "service": "exam_review",
+      "text": "re-evaluate exam marking"
+    },
+    {
+      "id": "TR-makeup_exam-01",
+      "service": "makeup_exam",
+      "text": "reschedule assessment after absence"
+    },
+    {
+      "id": "TR-makeup_exam-02",
+      "service": "makeup_exam",
+      "text": "alternative sitting missed test"
+    },
+    {
+      "id": "TR-makeup_exam-03",
+      "service": "makeup_exam",
+      "text": "examination deferred for illness"
+    },
+    {
+      "id": "TR-makeup_exam-04",
+      "service": "makeup_exam",
+      "text": "take missed midterm another day"
+    },
+    {
+      "id": "TR-makeup_exam-05",
+      "service": "makeup_exam",
+      "text": "request replacement assessment sitting"
+    },
+    {
+      "id": "TR-scholarship-01",
+      "service": "scholarship",
+      "text": "continue existing merit award"
+    },
+    {
+      "id": "TR-scholarship-02",
+      "service": "scholarship",
+      "text": "extend current scholarship funding"
+    },
+    {
+      "id": "TR-scholarship-03",
+      "service": "scholarship",
+      "text": "renew academic award next year"
+    },
+    {
+      "id": "TR-scholarship-04",
+      "service": "scholarship",
+      "text": "maintain funded scholarship status"
+    },
+    {
+      "id": "TR-scholarship-05",
+      "service": "scholarship",
+      "text": "existing grant renewal"
+    },
+    {
+      "id": "TR-financial_aid-01",
+      "service": "financial_aid",
+      "text": "need based tuition support"
+    },
+    {
+      "id": "TR-financial_aid-02",
+      "service": "financial_aid",
+      "text": "financial difficulty paying university expenses"
+    },
+    {
+      "id": "TR-financial_aid-03",
+      "service": "financial_aid",
+      "text": "apply for funding due to income"
+    },
+    {
+      "id": "TR-financial_aid-04",
+      "service": "financial_aid",
+      "text": "hardship assistance for fees"
+    },
+    {
+      "id": "TR-financial_aid-05",
+      "service": "financial_aid",
+      "text": "low income tuition subsidy"
+    },
+    {
+      "id": "TR-payment_plan-01",
+      "service": "payment_plan",
+      "text": "split outstanding balance into payments"
+    },
+    {
+      "id": "TR-payment_plan-02",
+      "service": "payment_plan",
+      "text": "pay tuition in monthly portions"
+    },
+    {
+      "id": "TR-payment_plan-03",
+      "service": "payment_plan",
+      "text": "stagger school fee payments"
+    },
+    {
+      "id": "TR-payment_plan-04",
+      "service": "payment_plan",
+      "text": "arrange affordable payment schedule"
+    },
+    {
+      "id": "TR-payment_plan-05",
+      "service": "payment_plan",
+      "text": "installment arrangement for tuition"
+    },
+    {
+      "id": "TR-hostel-01",
+      "service": "hostel",
+      "text": "apply for on campus accommodation"
+    },
+    {
+      "id": "TR-hostel-02",
+      "service": "hostel",
+      "text": "reserve university residence space"
+    },
+    {
+      "id": "TR-hostel-03",
+      "service": "hostel",
+      "text": "place in student dormitory"
+    },
+    {
+      "id": "TR-hostel-04",
+      "service": "hostel",
+      "text": "first time housing application"
+    },
+    {
+      "id": "TR-hostel-05",
+      "service": "hostel",
+      "text": "request a residence room"
+    },
+    {
+      "id": "TR-hostel_transfer-01",
+      "service": "hostel_transfer",
+      "text": "move from assigned dorm to another"
+    },
+    {
+      "id": "TR-hostel_transfer-02",
+      "service": "hostel_transfer",
+      "text": "switch existing residence room"
+    },
+    {
+      "id": "TR-hostel_transfer-03",
+      "service": "hostel_transfer",
+      "text": "transfer accommodation due to roommates"
+    },
+    {
+      "id": "TR-hostel_transfer-04",
+      "service": "hostel_transfer",
+      "text": "relocate current hostel placement"
+    },
+    {
+      "id": "TR-hostel_transfer-05",
+      "service": "hostel_transfer",
+      "text": "room exchange within residence"
+    },
+    {
+      "id": "TR-internship_letter-01",
+      "service": "internship_letter",
+      "text": "letter confirming industrial placement"
+    },
+    {
+      "id": "TR-internship_letter-02",
+      "service": "internship_letter",
+      "text": "proof internship is part of study"
+    },
+    {
+      "id": "TR-internship_letter-03",
+      "service": "internship_letter",
+      "text": "employer requires university placement confirmation"
+    },
+    {
+      "id": "TR-internship_letter-04",
+      "service": "internship_letter",
+      "text": "document for workplace training"
+    },
+    {
+      "id": "TR-internship_letter-05",
+      "service": "internship_letter",
+      "text": "certification of student industrial attachment"
+    },
+    {
+      "id": "TR-career_appointment-01",
+      "service": "career_appointment",
+      "text": "resume writing help for job search"
+    },
+    {
+      "id": "TR-career_appointment-02",
+      "service": "career_appointment",
+      "text": "practice recruitment interview"
+    },
+    {
+      "id": "TR-career_appointment-03",
+      "service": "career_appointment",
+      "text": "graduate employment guidance"
+    },
+    {
+      "id": "TR-career_appointment-04",
+      "service": "career_appointment",
+      "text": "book career advisor meeting"
+    },
+    {
+      "id": "TR-career_appointment-05",
+      "service": "career_appointment",
+      "text": "review resume with placement counselor"
+    },
+    {
+      "id": "TR-capstone-01",
+      "service": "capstone",
+      "text": "approval of final project concept"
+    },
+    {
+      "id": "TR-capstone-02",
+      "service": "capstone",
+      "text": "submit research project topic for approval"
+    },
+    {
+      "id": "TR-capstone-03",
+      "service": "capstone",
+      "text": "get capstone idea endorsed"
+    },
+    {
+      "id": "TR-capstone-04",
+      "service": "capstone",
+      "text": "academic team project proposal"
+    },
+    {
+      "id": "TR-capstone-05",
+      "service": "capstone",
+      "text": "final-year research idea presentation"
+    },
+    {
+      "id": "TR-project_supervision-01",
+      "service": "project_supervision",
+      "text": "reassign project research mentor"
+    },
+    {
+      "id": "TR-project_supervision-02",
+      "service": "project_supervision",
+      "text": "appoint academic project advisor"
+    },
+    {
+      "id": "TR-project_supervision-03",
+      "service": "project_supervision",
+      "text": "find supervision for thesis topic"
+    },
+    {
+      "id": "TR-project_supervision-04",
+      "service": "project_supervision",
+      "text": "replace departing research adviser"
+    },
+    {
+      "id": "TR-project_supervision-05",
+      "service": "project_supervision",
+      "text": "request a project faculty mentor"
+    },
+    {
+      "id": "TR-attendance_review-01",
+      "service": "attendance_review",
+      "text": "incorrect absent mark despite attending"
+    },
+    {
+      "id": "TR-attendance_review-02",
+      "service": "attendance_review",
+      "text": "class presence record correction"
+    },
+    {
+      "id": "TR-attendance_review-03",
+      "service": "attendance_review",
+      "text": "fix attendance entry for lecture"
+    },
+    {
+      "id": "TR-attendance_review-04",
+      "service": "attendance_review",
+      "text": "dispute being marked absent"
+    },
+    {
+      "id": "TR-attendance_review-05",
+      "service": "attendance_review",
+      "text": "review recorded attendance mistake"
+    },
+    {
+      "id": "TR-course_add_drop-01",
+      "service": "course_add_drop",
+      "text": "remove registered class and take another"
+    },
+    {
+      "id": "TR-course_add_drop-02",
+      "service": "course_add_drop",
+      "text": "change course registration selection"
+    },
+    {
+      "id": "TR-course_add_drop-03",
+      "service": "course_add_drop",
+      "text": "swap subject section during registration"
+    },
+    {
+      "id": "TR-course_add_drop-04",
+      "service": "course_add_drop",
+      "text": "add or withdraw module"
+    },
+    {
+      "id": "TR-course_add_drop-05",
+      "service": "course_add_drop",
+      "text": "replace enrolled course"
+    },
+    {
+      "id": "TR-access_support-01",
+      "service": "access_support",
+      "text": "accessible learning accommodations"
+    },
+    {
+      "id": "TR-access_support-02",
+      "service": "access_support",
+      "text": "adapt classroom for mobility needs"
+    },
+    {
+      "id": "TR-access_support-03",
+      "service": "access_support",
+      "text": "reasonable adjustment for hearing barrier"
+    },
+    {
+      "id": "TR-access_support-04",
+      "service": "access_support",
+      "text": "support for disability access"
+    },
+    {
+      "id": "TR-access_support-05",
+      "service": "access_support",
+      "text": "help with physical access to lessons"
+    },
+    {
+      "id": "TR-bus_pass-01",
+      "service": "bus_pass",
+      "text": "permit to use university commuter coach"
+    },
+    {
+      "id": "TR-bus_pass-02",
+      "service": "bus_pass",
+      "text": "campus shuttle travel card"
+    },
+    {
+      "id": "TR-bus_pass-03",
+      "service": "bus_pass",
+      "text": "register for university transport route"
+    },
+    {
+      "id": "TR-bus_pass-04",
+      "service": "bus_pass",
+      "text": "school bus travel subscription"
+    },
+    {
+      "id": "TR-bus_pass-05",
+      "service": "bus_pass",
+      "text": "student commute bus access"
+    },
+    {
+      "id": "TR-account_support-01",
+      "service": "account_support",
+      "text": "forgot sign in credential"
+    },
+    {
+      "id": "TR-account_support-02",
+      "service": "account_support",
+      "text": "cannot log into university portal"
+    },
+    {
+      "id": "TR-account_support-03",
+      "service": "account_support",
+      "text": "locked student information account"
+    },
+    {
+      "id": "TR-account_support-04",
+      "service": "account_support",
+      "text": "reset campus authentication password"
+    },
+    {
+      "id": "TR-account_support-05",
+      "service": "account_support",
+      "text": "campus system refuses login"
+    },
+    {
+      "id": "TR-campus_incident-01",
+      "service": "campus_incident",
+      "text": "classroom fixture broken"
+    },
+    {
+      "id": "TR-campus_incident-02",
+      "service": "campus_incident",
+      "text": "repair leaking ceiling"
+    },
+    {
+      "id": "TR-campus_incident-03",
+      "service": "campus_incident",
+      "text": "report faulty campus infrastructure"
+    },
+    {
+      "id": "TR-campus_incident-04",
+      "service": "campus_incident",
+      "text": "building maintenance issue"
+    },
+    {
+      "id": "TR-campus_incident-05",
+      "service": "campus_incident",
+      "text": "damaged classroom furniture"
+    },
+    {
+      "id": "TR-book_renewal-01",
+      "service": "book_renewal",
+      "text": "extend the date for borrowed textbook"
+    },
+    {
+      "id": "TR-book_renewal-02",
+      "service": "book_renewal",
+      "text": "renew library checkout before due date"
+    },
+    {
+      "id": "TR-book_renewal-03",
+      "service": "book_renewal",
+      "text": "keep a book for another loan period"
+    },
+    {
+      "id": "TR-book_renewal-04",
+      "service": "book_renewal",
+      "text": "request longer loan duration"
+    },
+    {
+      "id": "TR-book_renewal-05",
+      "service": "book_renewal",
+      "text": "extend borrowed reading material"
+    },
+    {
+      "id": "TR-library_fine-01",
+      "service": "library_fine",
+      "text": "challenge late return penalty"
+    },
+    {
+      "id": "TR-library_fine-02",
+      "service": "library_fine",
+      "text": "dispute library monetary charge"
+    },
+    {
+      "id": "TR-library_fine-03",
+      "service": "library_fine",
+      "text": "appeal overdue book fine"
+    },
+    {
+      "id": "TR-library_fine-04",
+      "service": "library_fine",
+      "text": "return scanner inaccurate library bill"
+    },
+    {
+      "id": "TR-library_fine-05",
+      "service": "library_fine",
+      "text": "review book return charges"
+    },
+    {
+      "id": "TR-degree_correction-01",
+      "service": "degree_correction",
+      "text": "wrong spelling on awarded diploma"
+    },
+    {
+      "id": "TR-degree_correction-02",
+      "service": "degree_correction",
+      "text": "amend printed graduation certificate"
+    },
+    {
+      "id": "TR-degree_correction-03",
+      "service": "degree_correction",
+      "text": "degree document carries incorrect name"
+    },
+    {
+      "id": "TR-degree_correction-04",
+      "service": "degree_correction",
+      "text": "correct final award certificate"
+    },
+    {
+      "id": "TR-degree_correction-05",
+      "service": "degree_correction",
+      "text": "fix typo on diploma"
+    },
+    {
+      "id": "TR-leave_request-01",
+      "service": "leave_request",
+      "text": "temporarily pause degree enrollment"
+    },
+    {
+      "id": "TR-leave_request-02",
+      "service": "leave_request",
+      "text": "take one term off studies"
+    },
+    {
+      "id": "TR-leave_request-03",
+      "service": "leave_request",
+      "text": "academic break and resume later"
+    },
+    {
+      "id": "TR-leave_request-04",
+      "service": "leave_request",
+      "text": "suspend enrollment for a semester"
+    },
+    {
+      "id": "TR-leave_request-05",
+      "service": "leave_request",
+      "text": "request temporary study interruption"
+    },
+    {
+      "id": "TR-readmission-01",
+      "service": "readmission",
+      "text": "rejoin after enrollment break"
+    },
+    {
+      "id": "TR-readmission-02",
+      "service": "readmission",
+      "text": "resume degree after leave"
+    },
+    {
+      "id": "TR-readmission-03",
+      "service": "readmission",
+      "text": "restore inactive registration status"
+    },
+    {
+      "id": "TR-readmission-04",
+      "service": "readmission",
+      "text": "restart study after withdrawal"
+    },
+    {
+      "id": "TR-readmission-05",
+      "service": "readmission",
+      "text": "return after academic interruption"
+    },
+    {
+      "id": "TR-exam_conflict-01",
+      "service": "exam_conflict",
+      "text": "two final papers scheduled together"
+    },
+    {
+      "id": "TR-exam_conflict-02",
+      "service": "exam_conflict",
+      "text": "same time examination appointments"
+    },
+    {
+      "id": "TR-exam_conflict-03",
+      "service": "exam_conflict",
+      "text": "conflicting published exam schedule"
+    },
+    {
+      "id": "TR-exam_conflict-04",
+      "service": "exam_conflict",
+      "text": "overlap between examination slots"
+    },
+    {
+      "id": "TR-exam_conflict-05",
+      "service": "exam_conflict",
+      "text": "simultaneous examination sessions"
+    },
+    {
+      "id": "TR-lab_access-01",
+      "service": "lab_access",
+      "text": "permission to enter computing lab"
+    },
+    {
+      "id": "TR-lab_access-02",
+      "service": "lab_access",
+      "text": "use laboratory after timetable hours"
+    },
+    {
+      "id": "TR-lab_access-03",
+      "service": "lab_access",
+      "text": "research lab door permission"
+    },
+    {
+      "id": "TR-lab_access-04",
+      "service": "lab_access",
+      "text": "access lab outside class"
+    },
+    {
+      "id": "TR-lab_access-05",
+      "service": "lab_access",
+      "text": "laboratory account access for course"
+    },
+    {
+      "id": "TR-wifi_support-01",
+      "service": "wifi_support",
+      "text": "wireless connection at university fails"
+    },
+    {
+      "id": "TR-wifi_support-02",
+      "service": "wifi_support",
+      "text": "cannot connect to campus wireless internet"
+    },
+    {
+      "id": "TR-wifi_support-03",
+      "service": "wifi_support",
+      "text": "campus hotspot not working"
+    },
+    {
+      "id": "TR-wifi_support-04",
+      "service": "wifi_support",
+      "text": "network outage in lecture hall"
+    },
+    {
+      "id": "TR-wifi_support-05",
+      "service": "wifi_support",
+      "text": "wireless access point problem"
+    },
+    {
+      "id": "TR-fee_refund-01",
+      "service": "fee_refund",
+      "text": "request return of overpaid fees"
+    },
+    {
+      "id": "TR-fee_refund-02",
+      "service": "fee_refund",
+      "text": "recover extra tuition transfer"
+    },
+    {
+      "id": "TR-fee_refund-03",
+      "service": "fee_refund",
+      "text": "return money after withdrawal"
+    },
+    {
+      "id": "TR-fee_refund-04",
+      "service": "fee_refund",
+      "text": "duplicate tuition charge reimbursement"
+    },
+    {
+      "id": "TR-fee_refund-05",
+      "service": "fee_refund",
+      "text": "recover excess university payment"
+    },
+    {
+      "id": "TR-event_approval-01",
+      "service": "event_approval",
+      "text": "reserve a hall for society activity"
+    },
+    {
+      "id": "TR-event_approval-02",
+      "service": "event_approval",
+      "text": "authorize student club function"
+    },
+    {
+      "id": "TR-event_approval-03",
+      "service": "event_approval",
+      "text": "book campus space for student gathering"
+    },
+    {
+      "id": "TR-event_approval-04",
+      "service": "event_approval",
+      "text": "approval for organized campus function"
+    },
+    {
+      "id": "TR-event_approval-05",
+      "service": "event_approval",
+      "text": "request auditorium for society program"
+    },
+    {
+      "id": "TR-equipment_loan-01",
+      "service": "equipment_loan",
+      "text": "check out audiovisual device"
+    },
+    {
+      "id": "TR-equipment_loan-02",
+      "service": "equipment_loan",
+      "text": "borrow presentation equipment for coursework"
+    },
+    {
+      "id": "TR-equipment_loan-03",
+      "service": "equipment_loan",
+      "text": "temporary camera lending for academic use"
+    },
+    {
+      "id": "TR-equipment_loan-04",
+      "service": "equipment_loan",
+      "text": "request projector asset loan"
+    },
+    {
+      "id": "TR-equipment_loan-05",
+      "service": "equipment_loan",
+      "text": "borrow university hardware and return it"
+    },
+    {
+      "id": "TR-locker_request-01",
+      "service": "locker_request",
+      "text": "assign storage compartment for student"
+    },
+    {
+      "id": "TR-locker_request-02",
+      "service": "locker_request",
+      "text": "place to store belongings in campus building"
+    },
+    {
+      "id": "TR-locker_request-03",
+      "service": "locker_request",
+      "text": "request locker for the term"
+    },
+    {
+      "id": "TR-locker_request-04",
+      "service": "locker_request",
+      "text": "lost key to assigned storage locker"
+    },
+    {
+      "id": "TR-locker_request-05",
+      "service": "locker_request",
+      "text": "allocate personal campus storage"
+    }
+  ],
+  "concepts": {
+    "clearance": [
+      "graduate dues",
+      "degree signoff",
+      "library finance",
+      "final clearance",
+      "departure signatures",
+      "settled obligations"
+    ],
+    "fee_verification": [
+      "tuition paid",
+      "fee pending",
+      "payment verify",
+      "bank transfer",
+      "payment credit",
+      "invoice paid",
+      "paid status",
+      "debit tuition"
+    ],
+    "id_replacement": [
+      "identity lose",
+      "badge lose",
+      "badge replace",
+      "card stolen",
+      "identification broken",
+      "pass replace",
+      "id replace"
+    ],
+    "enrollment_letter": [
+      "active status",
+      "current enrollment",
+      "proof register",
+      "student certificate",
+      "letter bank",
+      "confirm studying",
+      "visa evidence"
+    ],
+    "consultation": [
+      "lecture explain",
+      "instructor discuss",
+      "topic conversation",
+      "academic meeting",
+      "exercise explain",
+      "course consultation"
+    ],
+    "semester_plan": [
+      "credit cap",
+      "credit limit",
+      "next term course",
+      "course planning",
+      "schedule clashes",
+      "choose units",
+      "select course",
+      "register clash"
+    ],
+    "transcript": [
+      "official grade",
+      "certified marks",
+      "academic record",
+      "course grade",
+      "formal marks",
+      "transcript",
+      "statement results"
+    ],
+    "exam_review": [
+      "mark incorrectly",
+      "grading mistake",
+      "exam score",
+      "grade appeal",
+      "test check",
+      "score reconsider",
+      "assessment grading",
+      "paper mark"
+    ],
+    "makeup_exam": [
+      "missed sitting",
+      "exam absent",
+      "exam illness",
+      "assessment absent",
+      "later sitting",
+      "deferred assessment",
+      "midterm hospital"
+    ],
+    "scholarship": [
+      "merit award",
+      "renew grant",
+      "existing funding",
+      "renew scholarship",
+      "continue award",
+      "extend award",
+      "award renewal"
+    ],
+    "financial_aid": [
+      "family tuition",
+      "financial hardship",
+      "low income",
+      "afford tuition",
+      "funding income",
+      "parent job",
+      "support tuition"
+    ],
+    "payment_plan": [
+      "divide bill",
+      "split tuition",
+      "monthly payment",
+      "payment schedule",
+      "pay months",
+      "lump sum",
+      "installments",
+      "installment"
+    ],
+    "hostel": [
+      "university residence",
+      "accommodation apply",
+      "dorm place",
+      "room reserve",
+      "housing application",
+      "place live",
+      "first dorm"
+    ],
+    "hostel_transfer": [
+      "move room",
+      "change room",
+      "current residence",
+      "assigned residence",
+      "present accommodation",
+      "different dorm",
+      "switch housing"
+    ],
+    "internship_letter": [
+      "placement confirmation",
+      "industry training",
+      "work placement",
+      "company letter",
+      "internship proof",
+      "host employer"
+    ],
+    "career_appointment": [
+      "resume review",
+      "resume critique",
+      "graduate recruitment",
+      "job guidance",
+      "career adviser",
+      "job interview",
+      "practice interview",
+      "resume improving"
+    ],
+    "capstone": [
+      "project topic",
+      "design idea",
+      "proposal approval",
+      "senior design",
+      "project concept",
+      "research idea",
+      "capstone"
+    ],
+    "project_supervision": [
+      "project adviser",
+      "research mentor",
+      "faculty oversee",
+      "thesis guide",
+      "supervisor change",
+      "replace advisor",
+      "project supervision"
+    ],
+    "attendance_review": [
+      "mark absent",
+      "presence record",
+      "attendance error",
+      "attend absent",
+      "presence incorrectly",
+      "class absent",
+      "record absent"
+    ],
+    "course_add_drop": [
+      "section change",
+      "switch section",
+      "remove course",
+      "replace course",
+      "drop course",
+      "wrong section",
+      "add course",
+      "withdraw course"
+    ],
+    "access_support": [
+      "access classroom",
+      "mobility aid",
+      "class accommodation",
+      "hearing support",
+      "wheelchair",
+      "accessibility",
+      "reasonable adjustment",
+      "hearing barrier"
+    ],
+    "bus_pass": [
+      "commuter coach",
+      "shuttle route",
+      "bus pass",
+      "transport stop",
+      "ride coach",
+      "daily commute",
+      "university coach"
+    ],
+    "account_support": [
+      "portal login",
+      "login credential",
+      "account locked",
+      "password reset",
+      "authenticate system",
+      "portal credential",
+      "sign in",
+      "student portal",
+      "login screen"
+    ],
+    "campus_incident": [
+      "broken fixture",
+      "room repair",
+      "building leak",
+      "ceiling dripping",
+      "room fan",
+      "water ceiling",
+      "maintenance",
+      "broken chair",
+      "repair light"
+    ],
+    "book_renewal": [
+      "book renew",
+      "book loan",
+      "borrow textbook",
+      "extend loan",
+      "return date",
+      "borrow volume",
+      "library checkout",
+      "prolong loan"
+    ],
+    "library_fine": [
+      "library fine",
+      "library charge",
+      "overdue penalty",
+      "book penalty",
+      "return charge",
+      "return penalty",
+      "late charge",
+      "disputed fine",
+      "book charge"
+    ],
+    "degree_correction": [
+      "diploma name",
+      "certificate incorrect",
+      "degree correction",
+      "degree paper",
+      "certificate surname",
+      "graduation certificate",
+      "award typo"
+    ],
+    "leave_request": [
+      "pause study",
+      "study break",
+      "temporary leave",
+      "freeze term",
+      "studies hold",
+      "pause register",
+      "leave semester",
+      "temporary break"
+    ],
+    "readmission": [
+      "return study",
+      "rejoin degree",
+      "inactive enrollment",
+      "restart after",
+      "resume degree",
+      "enrollment inactive",
+      "reactivate enrollment",
+      "paused degree"
+    ],
+    "exam_conflict": [
+      "exam simultaneous",
+      "exam clash",
+      "exam same time",
+      "exam conflict",
+      "timetable finals",
+      "midterm collide",
+      "paper scheduled",
+      "assessment simultaneous"
+    ],
+    "lab_access": [
+      "lab permission",
+      "lab access",
+      "lab entry",
+      "lab saturday",
+      "computer room use",
+      "lab work",
+      "laboratory permission",
+      "lab facilities"
+    ],
+    "wifi_support": [
+      "wifi",
+      "wireless network",
+      "campus internet",
+      "access point",
+      "hotspot",
+      "wireless connection",
+      "internet outage"
+    ],
+    "fee_refund": [
+      "tuition refund",
+      "double paid",
+      "duplicate payment",
+      "fee return",
+      "semester reimbursement",
+      "return money",
+      "excess payment",
+      "refund"
+    ],
+    "event_approval": [
+      "society venue",
+      "club meeting",
+      "event approval",
+      "reserve auditorium",
+      "student gathering",
+      "student association",
+      "speaker session",
+      "venue workshop"
+    ],
+    "equipment_loan": [
+      "borrow camera",
+      "borrow equipment",
+      "projector collect",
+      "projector loan",
+      "temporary hardware",
+      "equipment checkout",
+      "checkout microphone",
+      "equipment borrow",
+      "borrow projector",
+      "borrow microphone",
+      "borrow camera"
+    ],
+    "locker_request": [
+      "locker",
+      "store bag",
+      "storage term",
+      "storage compartment",
+      "secure belongings",
+      "locker key"
+    ]
+  }
+}
